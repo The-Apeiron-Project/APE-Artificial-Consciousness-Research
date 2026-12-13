@@ -45,6 +45,11 @@ We welcome good-faith contact, including researchers who disagree with our hypot
 
 Use the repository's [Issues](https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/issues) to introduce public work, propose a research question, or suggest a correction if Issues are available. Share only information you are comfortable making public. Please do not post private conversations, personal data, credentials, model secrets or unpublished third-party work. No access to private systems is implied.
 
+## December 13 research disclosure
+
+- [Emergence, meaning and embodied selfhood](EMERGENCE-AND-MEANING.md) — exploratory hypothesis, definitions, candidate mechanisms and limitations.
+- [Experimental roadmap](EXPERIMENTAL-ROADMAP.md) — proposed controlled studies and disconfirmation criteria.
+
 ## Research documents
 
 - [Philosophy](PHILOSOPHY.md) — consciousness before intelligence and epistemic neutrality.
