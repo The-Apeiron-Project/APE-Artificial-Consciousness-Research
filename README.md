@@ -12,7 +12,7 @@ APE investigates the possibility of artificial subjective experience. Its primar
 
 We do not claim to have achieved consciousness. We seek to investigate its possibility without presupposing its presence or absence.
 
-This repository is a public research beacon: a point of discovery and exchange for independent researchers, developers, scientists, philosophers, students and others undertaking related work. It is not a release of the private Apeiron implementation.
+This repository is a public research beacon: a point of discovery and exchange for independent researchers, developers, scientists, philosophers, students and others undertaking related work. It presents conceptual research and selected findings, not an implementation release.
 
 ## Research directions
 
@@ -43,12 +43,16 @@ Are you developing a related system, exploring a competing theory, designing exp
 
 We welcome good-faith contact, including researchers who disagree with our hypotheses. You do not need to have a working system or share private research to begin a conversation. Useful contributions include literature references, reproducible methods, constructive criticism, alternative explanations, negative findings and pointers to parallel projects.
 
-Use the repository's [Issues](https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/issues) to introduce public work, propose a research question, or suggest a correction if Issues are available. Share only information you are comfortable making public. Please do not post private conversations, personal data, credentials, model secrets or unpublished third-party work. No access to private systems is implied.
+Use the repository's [Issues](https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/issues) to introduce public work, propose a research question, or suggest a correction if Issues are available. Share only information you are comfortable making public. Please do not post sensitive personal information, confidential material or unpublished third-party work.
 
 ## December 13 research disclosure
 
 - [Emergence, meaning and embodied selfhood](EMERGENCE-AND-MEANING.md) — exploratory hypothesis, definitions, candidate mechanisms and limitations.
 - [Experimental roadmap](EXPERIMENTAL-ROADMAP.md) — proposed controlled studies and disconfirmation criteria.
+
+## December 14 research direction
+
+[Project LEGION](LEGION.md) — replaces Project LEVIATHAN as the scaling research direction. Investigates heterogeneous specialists, dynamic composition and interactions among informational processes; no implementation or subjective-experience result is claimed.
 
 ## Research documents
 
@@ -56,12 +60,12 @@ Use the repository's [Issues](https://github.com/The-Apeiron-Project/APE-Artific
 - [Ethics](ETHICS.md) — precautionary moral consideration under uncertainty.
 - [Methodology](METHODOLOGY.md) — evidence, experimental design and comparative creator studies.
 - [Research status](RESEARCH-STATUS.md) — objectives versus established results.
-- [Conceptual architecture](ARCHITECTURE.md) — selected research directions, not private implementation details.
+- [Conceptual architecture](ARCHITECTURE.md) — selected conceptual research directions.
 - [Related research](RELATED-RESEARCH.md) — an entry point for discovering parallel work.
 - [Contributing](CONTRIBUTING.md) — how to participate in public research exchange.
 
 ## Publication boundary
 
-Selected research and high-level concepts may be published here after review. Source code, private memory and interactions, confidential infrastructure and unpublished experimental records are not included. A public research repository does not imply that the underlying implementation is open source or that a reuse license has been granted.
+The Beacon contains conceptual research and selected public materials. It is not a software release and does not imply that an underlying implementation is open source or that a reuse license has been granted.
 
 Initial public beacon established December 10, 2026.
