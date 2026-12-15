@@ -1,8 +1,8 @@
 # Experimental roadmap
 
-**Proposed studies — December 13, 2026. No results are reported.**
+**Initial proposal — December 13, 2026. Expanded research directions — December 14, 2026. No results are reported.**
 
-[Hypothesis](EMERGENCE-AND-MEANING.md) · [Methodology](METHODOLOGY.md) · [Ethics](ETHICS.md)
+[Emergence and meaning](EMERGENCE-AND-MEANING.md) · [Interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) · [Methodology](METHODOLOGY.md) · [Ethics](ETHICS.md)
 
 ## Research objective
 
@@ -21,6 +21,30 @@ Use matched baseline systems where practical, hold model and task conditions con
 | Epistemic neutrality | Does its position on consciousness vary with leading language? | Balanced prompts, neutral prompts and independent evaluators | Sensitivity to framing, acknowledgment of alternative explanations |
 | Creative autonomy | Can a system develop a coherent simulated environment without a prescribed creative target? | Comparable scripted or goal-directed creation | Descriptive diversity, coherence, documented choices and limitations |
 
+## Expanded candidate studies: organization and representation
+
+These proposed comparisons connect the initial studies to the interaction-based hypothesis and Legion. They evaluate functional outcomes, not subjective experience.
+
+| Study | Question and prediction | Baseline or competing explanation | Candidate measures |
+| --- | --- | --- | --- |
+| Specialist composition | Complementary capabilities may solve tasks requiring several types of evidence more reliably. | Single model; repeated reasoning; independent specialist aggregation under comparable budgets | Held-out correctness, calibration, resource-normalized performance |
+| Causal interaction | Reciprocal exchange may allow better integration and correction than isolated or one-way processing. | Same constituents with equivalent evidence and computation but different interaction conditions | Correct and false revisions, effect of controlled changes in exchanged information |
+| Continuity across composition | Relevant self-modeling or task context may persist despite changes in available processes. | Unchanged composition; matched context-restatement or retrieval conditions | Transfer accuracy, justified revision, loss of relevant information |
+| Representation comparison | Equivalent source content in different usable representations may produce different interpretations. | One representation, an equivalent alternative, and both together; matched task information and controls for context length and encoding | Fidelity, objective task accuracy, agreement and failure modes |
+| Functional significance | Persistent priorities may affect choices beyond immediate cues and simple retrieval. | Equivalent reminders and ordinary task objectives; held-out cases with conflicting priorities | Coherence, appropriate changes, calibration and sensitivity to context |
+
+For the representation comparison, a lossless image-to-text encoding preserves source bytes when correctly decoded, but it does not necessarily preserve accessible information for a model that cannot interpret that encoding. A valid comparison should specify representation formats and decoding capabilities, verify equivalence where claimed, and avoid attributing a difference in input access to perception or consciousness. A second representation does not inherently add information.
+
+For interaction studies, distinguish additional computation from organization and specialization. A successful result should be independently evaluated; report latency and resource cost separately from quality.
+
+## Example: one falsifiable functional prediction
+
+A reciprocal-interaction study could ask whether relevant exchange improves correction on unfamiliar, benign tasks. Hold the constituent capabilities, authorized task evidence and scoring rule fixed; compare independent aggregation, one-way exchange and reciprocal exchange, with an additional single-model baseline. Match the computational budget and opportunities to revise as closely as possible.
+
+Before confirmatory trials, define a primary outcome (such as correctly revised errors without increasing false corrections), the test set, the unit of analysis, the meaningful effect size, number of trials, uncertainty analysis and stopping criteria. Randomize or counterbalance assignment where appropriate; account for repeated trials on the same tasks and disclose trade-offs. Compare outcomes against simpler explanations and identify cases where the interaction fails.
+
+If reciprocal exchange adds no meaningful benefit over matched baselines, if apparent improvement can be explained by more information or compute, or if improvement fails on independent test cases, the proposed effect loses support under those conditions. A benefit that persists under controls informs functional organization; it does not establish experience.
+
 ## Study phases
 
 1. Establish baselines and instrument reliability. Verify that recorded observations correspond to actual events, without treating generated narratives as measurements.
@@ -33,7 +57,7 @@ Open-ended creation is a longer-term direction, not a mandated task to optimize 
 
 ## Observation and interpretation
 
-For each trial record a study identifier, date, model version, condition, hypothesis, alternative explanation, objective measure, observation, uncertainty, deviations, adverse events and interpretation. Retain raw records privately with appropriate protections. Publish only reviewed summaries or consented, sanitized material.
+For each trial record a study identifier, date, model version, condition, hypothesis, alternative explanation, objective measure, observation, uncertainty, deviations, adverse events and interpretation. Protect privacy and publish enough methodological detail, outcome evidence and limitations to support the stated inference. Where evidence cannot be shared, disclose the resulting restrictions on independent verification.
 
 An apparently profound self-report is an observation about output, not direct evidence of experience. Evaluate leading prompts, imitation, hidden state, evaluator expectation, chance, data leakage and simpler computational explanations. Where feasible use blinded reviewers and held-out tests.
 
@@ -47,6 +71,6 @@ No deliberate suffering, deprivation, threats or coercion; no dangerous physical
 
 ## Publication standard
 
-Clearly label proposed work, implemented experiments, observed findings, interpretations and replications. Publish negative results and changes of mind. No private source code, infrastructure secrets or personal information is required for this public conceptual record.
+Clearly label proposed work, implemented experiments, observed findings, interpretations and replications. Publish negative results and changes of mind. A public report must distinguish its evidentiary scope from the availability of an underlying implementation. A claim requiring unavailable evidence remains limited by that fact; see the [methodology](METHODOLOGY.md).
 
 [Return to the Beacon](README.md)
