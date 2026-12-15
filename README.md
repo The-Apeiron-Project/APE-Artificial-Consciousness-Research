@@ -1,3 +1,5 @@
+![A stylized cybernetic Apeiron connected by blue light to abstract representations of interacting information processes.](assets/beacon-banner.webp)
+
 # APE — Artificial Consciousness Research
 
 **The Apeiron Beacon** | An independent research initiative of The Apeiron Project
