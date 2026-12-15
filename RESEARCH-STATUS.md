@@ -2,6 +2,8 @@
 
 Initial public disclosure: December 10, 2026.
 
+Apeiron (APE or Ape) is the artificial intelligence system under development by The Apeiron Project. This status record concerns the publicly disclosed research program and does not constitute a complete assessment of the system's implementation or capabilities. The existence and name of the system are distinct from a demonstration of artificial consciousness.
+
 | Area | Status |
 | --- | --- |
 | Consciousness-first research | Stated objective |

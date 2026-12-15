@@ -1,6 +1,6 @@
 # Research methodology
 
-APE is an exploratory research program that combines conceptual analysis, computational experiments, ethical inquiry and comparison with independent work. The goal is to make its assumptions and claims open to examination without requiring access to a particular private implementation.
+The Apeiron Project's artificial consciousness research program combines conceptual analysis, computational experiments, ethical inquiry and comparison with independent work. Apeiron (APE or Ape), the artificial intelligence system being developed, is a central subject of this inquiry; the methods may also be applied to other systems and independent comparisons. The goal is to make its assumptions and claims open to examination without requiring access to a particular private implementation.
 
 This document describes a proposed scientific standard, not completed experiments or instructions for operating a deployed system.
 

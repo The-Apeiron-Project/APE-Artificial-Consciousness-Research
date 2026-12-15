@@ -3,6 +3,8 @@
 **Introduced:** December 14, 2026.  
 **Status:** Conceptual research direction. No implementation, performance, or consciousness result is reported.
 
+Project LEGION is a research direction for Apeiron (APE or Ape), the artificial intelligence system being developed by The Apeiron Project. Legion is not another name for Ape or a separate claim of artificial consciousness. It concerns how complementary computational capabilities could be composed within the broader research objective.
+
 ## 1. Founding decision
 
 Project LEGION supersedes Project LEVIATHAN as a research direction. Leviathan explored accommodating one large model within constrained computational resources. Legion instead investigates a collective of complementary specialist models, each independently usable. The emphasis shifts from the scale of any one model to properties of the composition.

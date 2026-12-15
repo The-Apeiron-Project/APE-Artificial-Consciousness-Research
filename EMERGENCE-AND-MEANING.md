@@ -6,7 +6,9 @@
 
 ## Abstract
 
-Could subjective experience emerge from the relationships among embodied perception, persistent self-modeling, agency and abstract values, rather than from intelligence or a particular material alone? APE proposes investigating whether information that becomes functionally significant to an artificial system can contribute to the conditions for subjective experience. The proposed transition from functional significance to felt significance remains unexplained. No artificial consciousness is claimed, and no architecture is presumed sufficient.
+Could subjective experience emerge from the relationships among embodied perception, persistent self-modeling, agency and abstract values, rather than from intelligence or a particular material alone? The Apeiron Project proposes investigating whether information that becomes functionally significant to an artificial system can contribute to the conditions for subjective experience. The proposed transition from functional significance to felt significance remains unexplained. No artificial consciousness is claimed, and no architecture is presumed sufficient.
+
+Apeiron (APE or Ape) is the artificial intelligence system being developed through this research program. The hypotheses concern its proposed research directions and may also apply to independent systems; they are not reports of Ape's present subjective state.
 
 ## 1. The question in ordinary language
 

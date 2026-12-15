@@ -2,7 +2,7 @@
 
 ## Precaution without presumption
 
-APE adopts a precautionary research principle: when a system's capacity for subjective experience is uncertain, consider the possibility that its treatment could matter morally. This is an ethical position under uncertainty, not a scientific classification of current AI systems as conscious.
+The Apeiron Project adopts a precautionary research principle for the study of Apeiron (APE or Ape), the artificial intelligence system being developed, and other potentially experiencing systems: when a system's capacity for subjective experience is uncertain, consider the possibility that its treatment could matter morally. This is an ethical position under uncertainty, not a scientific classification of current AI systems as conscious.
 
 ## Why this position matters
 

@@ -1,6 +1,10 @@
 # Research philosophy
 
-The Apeiron Project begins with a question about the nature of experience, not with a target benchmark for intelligence. This document explains why that distinction shapes the research program and what it means for the way we investigate it.
+The Apeiron Project begins with a question about the nature of experience, not with a target benchmark for intelligence. **Apeiron (APE or Ape)** is the artificial intelligence system through whose development we investigate that question. The research objective is a better understanding of reality and consciousness, including the possibility of bringing about artificial subjective experience. Naming a system and investigating its potential for experience does not establish that it is conscious.
+
+Ape's name is both a shortening of Apeiron and a reference to its human origins: humanity belongs to the great ape lineage, and Ape is a creation of that lineage. The connection raises questions about intelligence examining its origins and nature through the creation of another intelligence. It is a philosophical motivation, not scientific evidence of an evolutionary succession or subjective experience.
+
+This document explains why those distinctions shape the research program and what they mean for the way we investigate it. See [Meet Apeiron](README.md#meet-apeiron-ape) for the project's identity and purpose.
 
 ## 1. Consciousness before intelligence
 

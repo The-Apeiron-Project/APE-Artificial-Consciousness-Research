@@ -1,6 +1,6 @@
 # Contributing to the Beacon
 
-Independent researchers, developers, philosophers, scientists and students are welcome, including those who disagree with APE's hypotheses.
+Apeiron (APE or Ape) is the artificial intelligence system at the center of The Apeiron Project's research. The Beacon is the public research publication and exchange. Independent researchers, developers, philosophers, scientists and students are welcome, including those who disagree with the project's hypotheses.
 
 Useful contributions include links to public projects or papers, alternative theories, experimental methods, reproducible findings, negative results, corrections and constructive criticism.
 

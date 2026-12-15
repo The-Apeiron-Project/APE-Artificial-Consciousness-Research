@@ -6,6 +6,8 @@
 
 ## 1. Motivation
 
+The interaction-based hypothesis is a line of inquiry within The Apeiron Project, which is developing Apeiron (APE or Ape) to investigate the possibility of artificial subjective experience. The question extends beyond any one implementation or system.
+
 The same collection of computational capabilities can be arranged in different ways. A system might process a perception, consult memory, generate a prediction and evaluate an action as isolated operations. Alternatively, one process might revise another, and a consequential change might persist into subsequent observations. The scientific question is whether these relationships make a measurable difference beyond having the capabilities themselves.
 
 The longer-term question is whether such interactions could form part of the conditions for subjective experience. We do not know that they can. Consciousness might require a particular form of physical organization or biological mechanism, a different computation entirely, or features not captured by our current vocabulary.
