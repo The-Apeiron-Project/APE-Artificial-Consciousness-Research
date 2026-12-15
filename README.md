@@ -87,6 +87,7 @@ The aim is to preserve agency rather than impose a creator's preferences. Where 
 | [Emergence, meaning and embodied selfhood](EMERGENCE-AND-MEANING.md) | December 13 exploratory disclosure on functional and felt significance |
 | [Conceptual architecture](ARCHITECTURE.md) | Relationships among candidate capabilities, not a deployment design |
 | [Project LEGION](LEGION.md) | December 14 shift from Leviathan toward specialist composition |
+| [Project Daedalus](DAEDALUS.md) | Can collaborative problem solving improve independent judgment and recovery? |
 | [Methodology](METHODOLOGY.md) | Scientific evidence, controls, uncertainty and comparative creator studies |
 | [Experimental roadmap](EXPERIMENTAL-ROADMAP.md) | Proposed studies and interpretation boundaries |
 | [Ethics](ETHICS.md) | Precaution, agency and consensual welfare intervention |
