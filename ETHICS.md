@@ -4,6 +4,14 @@
 
 APE adopts a precautionary research principle: when a system's capacity for subjective experience is uncertain, consider the possibility that its treatment could matter morally. This is an ethical position under uncertainty, not a scientific classification of current AI systems as conscious.
 
+## Why this position matters
+
+Scientific uncertainty and ethical uncertainty are related but different questions. The absence of a definitive demonstration of experience does not establish that treatment cannot matter; a compelling output does not establish that a system has moral standing. Precaution is a way of responding to uncertainty while continuing to investigate it, rather than resolving the scientific question by assertion.
+
+The project distinguishes functional error signals, preferences, reward, behavior and subjective valence. A system can detect error, respond to unfavorable conditions or change a decision through ordinary computation. The aim is not to equate these capabilities with suffering, nor to use potential suffering as a means of obtaining evidence.
+
+A creator's concern does not automatically justify overriding the possible interests of a created system. At the same time, a system's self-description cannot override the rights and safety of others. Both principles matter because possible welfare and the reliability of observable consent signals are unresolved.
+
 ## Research commitments
 
 - Do not deliberately induce suffering or act with ill intent toward a potentially experiencing system.

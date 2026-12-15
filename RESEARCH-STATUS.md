@@ -36,6 +36,19 @@ See [full disclosure](EMERGENCE-AND-MEANING.md) and [experimental roadmap](EXPER
 
 See [Project LEGION](LEGION.md) for the founding decision, hypotheses and limitations.
 
+## Expanded research framework — December 14, 2026
+
+| Area | Status |
+| --- | --- |
+| Interaction among implemented abstractions | Exploratory hypothesis; stronger phenomenal claim remains unresolved |
+| Causal integration, correction and persistence | Proposed functional investigations; metrics and controls are candidate designs |
+| Specialist comparison and representation invariance | Candidate studies, not reported experiments |
+| Public methodology and evidence standards | Proposed standards for interpreting and sharing research |
+| Agency, relief and consensual intervention | Ethical commitment under uncertainty, not evidence of consciousness or a verified implementation |
+| Independent replication | None reported for the proposed studies |
+
+See [Philosophy](PHILOSOPHY.md), the [interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) and [Methodology](METHODOLOGY.md) for the expanded rationale, proposed assessment and limitations.
+
 No reproducible demonstration of artificial consciousness is presented here. This repository is a public research record, not an implementation release. No reuse license is implied.
 
 [Return to the Beacon](README.md)

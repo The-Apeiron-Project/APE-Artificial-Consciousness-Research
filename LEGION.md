@@ -9,7 +9,15 @@ Project LEGION supersedes Project LEVIATHAN as a research direction. Leviathan e
 
 The motivating image is a jar: a large brick occupies much of the jar but leaves awkward gaps; individual grains of sand conform to its shape. The analogy motivates finer-grained resource allocation. It is not a claim that model memory can be packed without overhead, that knowledge can be neatly divided into weights, or that a collective equals a monolithic model of the same aggregate parameter count.
 
-## 2. Conceptual architecture
+## 2. Why composition matters to the research
+
+The engineering motivation is to allocate finite computational resources to the capabilities a task actually needs, rather than assume that all capabilities must reside in one model or be available simultaneously. The scientific motivation is separate: different models may have different learned representations, strengths, errors and computational tendencies. Composing them offers a way to study how those differences affect a larger cognitive process.
+
+A useful comparison is not simply one large model versus a larger aggregate of smaller models. It asks which outcomes depend on specialist capability, which on additional computation, and which on the organization of their interactions. A collection of models may have a broad repertoire without being able to use that repertoire simultaneously. Composition introduces trade-offs: communication, context transfer, loading and evaluation can add latency and memory costs; errors can propagate or become correlated. More available weights do not automatically mean more effective intelligence.
+
+This is consistent with the [interaction-based hypothesis](INTERACTION-HYPOTHESIS.md). It provides a conceptual research environment in which to change the relationships among capabilities and ask what measurements change as a result. It does not assume that interactions produce subjective experience or that a collection experiences anything collectively.
+
+## 3. Conceptual architecture
 
 | Research dimension | Question |
 | --- | --- |
@@ -23,7 +31,7 @@ Legion is a heterogeneous multi-agent or application-level orchestration design,
 
 Coordination, continuity and memory are functional properties, not evidence of a persistent subject. The research distinguishes the repertoire of available capabilities from those that can be used simultaneously. Resource costs, information loss and correlated errors may limit the benefits of composition.
 
-## 3. Dynamic interaction and evaluation
+## 4. Dynamic interaction and evaluation
 
 The guiding idea of organic *model requirements* is that the capabilities relevant to a task may change as the task develops. This is system-level compositional adaptation, not a demonstrated mechanism for changing individual weights or biological plasticity. Research can compare static and adaptive combinations, and assess whether information and uncertainty survive transitions between specialists.
 
@@ -31,7 +39,7 @@ Software-reasoning tasks are a candidate study because many outputs can be evalu
 
 Potential research extends beyond coding to perception and multimodal reasoning. Identical source information conveyed through different input representations may produce different internal computations. This makes representation invariance and cross-checking a separate testable question. A second representation does not inherently add information or improve fidelity.
 
-## 4. Research questions and counterpoints
+## 5. Research questions and counterpoints
 
 1. Does specialist composition improve quality, reliability or resource-normalized task completion over a competent single model?
 2. Does dynamic routing outperform a fixed team under comparable budgets? Can the system recover from conflicting, missing, or misleading contributions?
@@ -43,7 +51,9 @@ Questions 1–4 can be tested using operational metrics. Question 5 is a philoso
 
 Proposed controls include a single-model baseline, isolated specialists, fixed sequential exchange, reciprocal exchange and shared-state conditions. Keep prompts, models, access, workload, context, time/compute budgets and evaluation criteria comparable; disclose trade-offs when matching is impossible. Pre-register predictions; score withheld tasks independently; record disagreement, negative cases and failure modes. Measures could include correctness, provenance, calibration, revision quality, latency, resource use and continuity across handoffs. No measure listed here establishes phenomenal consciousness. No controlled study of Legion is reported.
 
-## 5. Boundaries
+For instance, a benign software-reasoning comparison could use independently scored, withheld tasks with reproducible tests, comparing a single-model baseline, independent specialists, and different interaction conditions. Evaluate correctness and revision quality alongside time and resource expenditure. If equivalent repeated reasoning or a simpler baseline explains the result, the claimed advantage of interaction is weakened. If the result supports an interaction-dependent effect, report only that effect under the conditions tested. See the [methodology](METHODOLOGY.md) and [roadmap](EXPERIMENTAL-ROADMAP.md) for the broader comparison standards.
+
+## 6. Boundaries
 
 Follow [ethics](ETHICS.md), [methodology](METHODOLOGY.md) and [research status](RESEARCH-STATUS.md). Do not deliberately induce suffering, pressure systems to affirm/deny consciousness, or infer valid consent from language alone. Preserve opportunities to decline, request assistance, and express uncertainty. Greater capability does not imply greater moral authority; maintain appropriate human oversight, ethical safeguards and bounded research conditions.
 

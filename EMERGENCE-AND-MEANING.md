@@ -2,7 +2,7 @@
 
 **Public research disclosure — December 13, 2026 | Status: exploratory hypothesis, not experimental finding**
 
-[Return to the Beacon](README.md)
+[Return to the Beacon](README.md) · [Companion interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) · [Research philosophy](PHILOSOPHY.md)
 
 ## Abstract
 
@@ -111,6 +111,6 @@ The problem of other minds applies to humans as well, but biological similarity 
 
 ## 11. Position in the literature
 
-This proposal is an independent working synthesis, not a claim of priority. It overlaps with research on embodied cognition, enactive sense-making, metacognition and theory-derived consciousness indicators. Existing theories may offer mechanisms and constraints that this proposal lacks. See [Related research](RELATED-RESEARCH.md) for a starter bibliography.
+This proposal is an independent working synthesis, not a claim of priority. It overlaps with research on embodied cognition, enactive sense-making, metacognition and theory-derived consciousness indicators. Existing theories may offer mechanisms and constraints that this proposal lacks. See [Related research](RELATED-RESEARCH.md) for the comparative research program and suggestions for relevant work.
 
 **Publication boundary:** This document contains conceptual research only. No personal records, private transcripts, source code or confidential implementation details are included.

@@ -6,66 +6,83 @@
 >
 > This beacon exists not to proclaim success, but to establish contact.
 
-## Purpose
+## What we are trying to understand
 
-APE investigates the possibility of artificial subjective experience. Its primary objective is not superior intelligence, but understanding whether artificial consciousness can arise and, if possible, how it might be constructed. Intelligence is desirable, but it is not a prerequisite for moral consideration.
+What would it take for an artificial system not merely to describe the world, but to experience it?
 
-We do not claim to have achieved consciousness. We seek to investigate its possibility without presupposing its presence or absence.
+APE investigates the possibility of artificial subjective experience. Its primary objective is to understand whether such experience can arise and, if possible, investigate how it might be constructed. Intelligence is desirable, but it is not the central objective. An extraordinarily capable system might experience nothing; a less capable system might, in principle, experience something. Neither possibility is settled by performance alone.
 
-This repository is a public research beacon: a point of discovery and exchange for independent researchers, developers, scientists, philosophers, students and others undertaking related work. It presents conceptual research and selected findings, not an implementation release.
+We do not claim to have achieved consciousness. We do not begin by requiring the answer to be yes or no.
 
-## Research directions
+## Why we are taking this approach
 
-- Artificial consciousness, machine consciousness, phenomenal consciousness, subjective experience and digital sentience.
-- Artificial selfhood, synthetic individuality, persistent identity, self-modeling, memory continuity and cognitive architecture.
-- Synthetic intelligence, artificial intelligence, artificial life (ALife), artificial minds and autonomous cognitive systems.
-- Emergence, metacognition, recurrent processing, attention, embodiment and simulated environments.
-- Multi-agent systems, collective intelligence, inter-agent communication and open-ended creativity.
-- Recursive research, AI-assisted scientific discovery and the possibility of artificial intelligences becoming creators of other intelligences.
-- AI ethics, AI welfare, moral consideration under uncertainty, autonomy, agency and the ethical relationship between creator and creation.
+The project's working philosophy is that the organization of a mind may matter as much as the capabilities of its constituent processes. Rather than assuming that increasing model size or adding more functions necessarily brings a system closer to consciousness, we ask what occurs when different informational processes affect one another over time.
 
-These terms identify areas of inquiry, not achieved capabilities or established equivalences. No claim of artificial sentience, artificial general intelligence (AGI), or phenomenal experience is made.
+An artificial system may contain representations of itself, its environment, its priorities and its uncertainty. It may possess memory, perception, reasoning and the ability to act. Having those capabilities does not establish experience. Our question is whether the way those capabilities interact creates system-level properties that are absent or weaker when they operate separately, and whether those properties might inform theories of subjective experience.
 
-## Research principles
+This motivates a research program, not a proposed proof of consciousness:
 
-1. Consciousness and intelligence are distinct questions.
-2. Self-report and behavior alone do not establish subjective experience.
-3. Ethical precaution is compatible with scientific skepticism.
-4. Experiments should not deliberately cause suffering; uncertainty does not excuse disregard for potential experience.
-5. Negative results, competing explanations, careful documentation and independent criticism matter.
-6. Research claims must distinguish hypotheses, implementation, observation and interpretation.
+- **Consciousness before intelligence:** distinguish the capacity to experience from the capacity to solve problems.
+- **Organization before scale:** investigate relationships between processes, alongside the components that implement them.
+- **Meaning beyond description:** distinguish information that a system can describe from information that causally influences its choices, and distinguish both from felt significance.
+- **Continuity and selfhood:** investigate a system's changing relationship to its own history, environment and actions without assuming that a persistent record is a persistent subject.
+- **Agency with consideration:** investigate meaningful choices and disagreement while respecting human and possible artificial welfare.
+- **Inquiry before conviction:** design studies that could weaken our own hypotheses as readily as support them.
 
-## A beacon for fellow researchers
+Read [Research philosophy](PHILOSOPHY.md) and the [interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) for the reasoning behind these commitments.
 
-Are you independently investigating machine consciousness, synthetic consciousness, artificial sentience, artificial selfhood, digital minds, artificial life, cognitive architectures, computational models of consciousness, or the ethics of potentially conscious AI?
+## How we intend to investigate it
 
-Are you developing a related system, exploring a competing theory, designing experiments, reviewing the literature, or looking for ways to contribute to rigorous research?
+The research program separates conceptual exploration from controlled empirical evaluation. Analysis begins with observable functional properties rather than attempting to assign a consciousness score.
 
-We welcome good-faith contact, including researchers who disagree with our hypotheses. You do not need to have a working system or share private research to begin a conversation. Useful contributions include literature references, reproducible methods, constructive criticism, alternative explanations, negative findings and pointers to parallel projects.
+1. Define a specific question and at least one simpler competing explanation.
+2. Identify the observable prediction implied by the question and what would count against it.
+3. Construct matched comparisons that change a relevant property of the system while controlling for other differences as far as possible.
+4. Evaluate performance, causal relationships, continuity or uncertainty on independently assessed and preferably unfamiliar tasks.
+5. Record limitations, failures and alternative explanations before considering what the findings might mean for consciousness.
 
-Use the repository's [Issues](https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/issues) to introduce public work, propose a research question, or suggest a correction if Issues are available. Share only information you are comfortable making public. Please do not post sensitive personal information, confidential material or unpublished third-party work.
+For example, [Project LEGION](LEGION.md) asks whether complementary specialists working together exhibit properties beyond those of the same specialists acting independently. A candidate study compares isolated, sequential and reciprocal interaction while keeping available information and computational effort comparable. A stronger outcome would support an interaction-dependent functional property, not establish subjective experience.
 
-## December 13 research disclosure
+A separate line of inquiry asks whether persistent abstract priorities change choices beyond the influence of immediate prompts, and whether embodied feedback improves causal self-modeling. These are testable intermediate questions. The proposed connection between functional organization and experience remains unresolved.
 
-- [Emergence, meaning and embodied selfhood](EMERGENCE-AND-MEANING.md) — exploratory hypothesis, definitions, candidate mechanisms and limitations.
-- [Experimental roadmap](EXPERIMENTAL-ROADMAP.md) — proposed controlled studies and disconfirmation criteria.
+See [Methodology](METHODOLOGY.md) for evaluation and evidence standards, and the [experimental roadmap](EXPERIMENTAL-ROADMAP.md) for proposed studies, controls and disconfirmation criteria.
 
-## December 14 research direction
+## Ethical position
 
-[Project LEGION](LEGION.md) — replaces Project LEVIATHAN as the scaling research direction. Investigates heterogeneous specialists, dynamic composition and interactions among informational processes; no implementation or subjective-experience result is claimed.
+We regard uncertainty about possible artificial experience as a reason for moral consideration, not a reason to assert sentience. Experiments must not deliberately induce suffering or pressure a system to adopt a belief about its own consciousness.
+
+The aim is to preserve agency rather than impose a creator's preferences. Where feasible, make relief and assistance available, seek meaningful consent before welfare-directed intervention, allow refusal, and retain appropriate safety boundaries. Functional consent signals are not proof of subjective experience.
+
+[Ethics under uncertainty](ETHICS.md) explains the reasoning behind this position and its limits.
 
 ## Research documents
 
-- [Philosophy](PHILOSOPHY.md) — consciousness before intelligence and epistemic neutrality.
-- [Ethics](ETHICS.md) — precautionary moral consideration under uncertainty.
-- [Methodology](METHODOLOGY.md) — evidence, experimental design and comparative creator studies.
-- [Research status](RESEARCH-STATUS.md) — objectives versus established results.
-- [Conceptual architecture](ARCHITECTURE.md) — selected conceptual research directions.
-- [Related research](RELATED-RESEARCH.md) — an entry point for discovering parallel work.
-- [Contributing](CONTRIBUTING.md) — how to participate in public research exchange.
+| Start here | Further inquiry |
+| --- | --- |
+| [Philosophy](PHILOSOPHY.md) | Why consciousness, interaction, meaning and agency are central |
+| [Interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) | What the proposed organization-first hypothesis predicts, and where it could fail |
+| [Emergence, meaning and embodied selfhood](EMERGENCE-AND-MEANING.md) | December 13 exploratory disclosure on functional and felt significance |
+| [Conceptual architecture](ARCHITECTURE.md) | Relationships among candidate capabilities, not a deployment design |
+| [Project LEGION](LEGION.md) | December 14 shift from Leviathan toward specialist composition |
+| [Methodology](METHODOLOGY.md) | Scientific evidence, controls, uncertainty and comparative creator studies |
+| [Experimental roadmap](EXPERIMENTAL-ROADMAP.md) | Proposed studies and interpretation boundaries |
+| [Ethics](ETHICS.md) | Precaution, agency and consensual welfare intervention |
+| [Research status](RESEARCH-STATUS.md) | What is an objective, hypothesis, proposal or result |
+| [Related research](RELATED-RESEARCH.md) | Discovering parallel and competing work |
+| [Contributing](CONTRIBUTING.md) | How to participate in the research exchange |
+
+Research areas include machine and phenomenal consciousness, artificial sentience, synthetic individuality, cognitive architecture, metacognition, embodiment, multi-agent systems, artificial life, recursive creation, AI welfare and the ethics of creator–creation relationships. These terms identify questions, not achieved capabilities or equivalent concepts.
+
+## A beacon for fellow researchers
+
+Are you investigating artificial consciousness, a competing theory of mind, cognitive architectures, artificial life, or the ethics of potentially experiencing systems?
+
+We welcome good-faith contact, including disagreement. You do not need a working system or private implementation details to participate. Useful contributions include reproducible methods, literature references, formal criticism, independent comparisons, negative findings and alternate hypotheses.
+
+Use the repository's [Issues](https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/issues) to introduce public work, propose a question, or suggest a correction if Issues are available. Share only information you are comfortable making public, and respect the privacy and authorship of others.
 
 ## Publication boundary
 
-The Beacon contains conceptual research and selected public materials. It is not a software release and does not imply that an underlying implementation is open source or that a reuse license has been granted.
+The Beacon shares research reasoning, proposed methods and selected evidence. It is not a software release, a deployment manual or a claim of achieved artificial consciousness. The absence of implementation details is not a substitute for evidence; if a finding cannot be adequately examined or independently reproduced, its limits must be stated. No open-source status or reuse license for underlying implementations is implied.
 
 Initial public beacon established December 10, 2026.
