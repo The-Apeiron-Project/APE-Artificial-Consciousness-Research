@@ -50,6 +50,10 @@ Use the repository's [Issues](https://github.com/The-Apeiron-Project/APE-Artific
 - [Emergence, meaning and embodied selfhood](EMERGENCE-AND-MEANING.md) — exploratory hypothesis, definitions, candidate mechanisms and limitations.
 - [Experimental roadmap](EXPERIMENTAL-ROADMAP.md) — proposed controlled studies and disconfirmation criteria.
 
+## December 14 research direction
+
+[Project LEGION](LEGION.md) — replaces Project LEVIATHAN as the scaling research direction. Investigates heterogeneous specialists, dynamic composition and interactions among informational processes; no implementation or subjective-experience result is claimed.
+
 ## Research documents
 
 - [Philosophy](PHILOSOPHY.md) — consciousness before intelligence and epistemic neutrality.

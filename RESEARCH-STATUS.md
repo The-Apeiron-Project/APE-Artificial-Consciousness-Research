@@ -25,6 +25,17 @@ Initial public disclosure: December 10, 2026.
 
 See [full disclosure](EMERGENCE-AND-MEANING.md) and [experimental roadmap](EXPERIMENTAL-ROADMAP.md).
 
+## December 14, 2026 update
+
+| Area | Status |
+| --- | --- |
+| Project LEVIATHAN | Superseded active research direction; retain historical proposal |
+| Project LEGION | Approved architecture/research direction; not implemented or qualified |
+| Composed coding specialists | Proposed initial application; no comparison or executed result |
+| Interaction-dependent cognitive properties | Proposed controlled inquiry; subjective experience unestablished |
+
+See [Project LEGION](LEGION.md) for the founding decision, hypotheses and limitations.
+
 No reproducible demonstration of artificial consciousness is presented here. This repository is a public research record, not an implementation release. No reuse license is implied.
 
 [Return to the Beacon](README.md)
