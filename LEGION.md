@@ -1,34 +1,33 @@
 # Project LEGION — Composed specialist intelligence
 
-**Decision date:** December 14, 2026.  
-**Status:** Approved research direction; design only. No implementation, performance, or consciousness result is reported.
+**Introduced:** December 14, 2026.  
+**Status:** Conceptual research direction. No implementation, performance, or consciousness result is reported.
 
 ## 1. Founding decision
 
-Project LEGION replaces Project LEVIATHAN as the active direction for scaling Apeiron's available intelligence. Leviathan explored fitting one very large model into constrained resources through partitioning and selective residency. Legion instead composes a collective from independently usable, complementary specialist models. Preserve the former research as history, not a current prerequisite.
+Project LEGION supersedes Project LEVIATHAN as a research direction. Leviathan explored accommodating one large model within constrained computational resources. Legion instead investigates a collective of complementary specialist models, each independently usable. The emphasis shifts from the scale of any one model to properties of the composition.
 
 The motivating image is a jar: a large brick occupies much of the jar but leaves awkward gaps; individual grains of sand conform to its shape. The analogy motivates finer-grained resource allocation. It is not a claim that model memory can be packed without overhead, that knowledge can be neatly divided into weights, or that a collective equals a monolithic model of the same aggregate parameter count.
 
-## 2. Research architecture
+## 2. Conceptual architecture
 
-| Element | Intended function |
+| Research dimension | Question |
 | --- | --- |
-| Apeiron | Persistent interpreter, contextual coordination and mediation of the user's objective |
-| Legion | Registry of independently qualified, complementary models and their capabilities |
-| Lightweight routing | Identify the capabilities required for the task; select a specialist or a sequence of specialists; reassess as results arrive |
-| Shared state | Explicit task context, provenance, intermediate results, uncertainty and handoffs across model changes |
-| Resource management | Keep admission within measured memory, processing and storage budgets; schedule sequential or concurrent execution as hardware permits |
-| Evaluation | Compare proposed results against evidence, independent checks and task-specific metrics; adapt model selection only on measured benefit |
+| Specialization | Do complementary capabilities improve collective performance? |
+| Coordination | How does the selection and organization of specialists influence results? |
+| Information exchange | How do different patterns of sharing information affect continuity, error correction and interpretation? |
+| Computational constraints | How does collective performance change under comparable memory, time and processing budgets? |
+| Evaluation | Which measurable outcomes distinguish collaboration from simpler alternatives? |
 
 Legion is a heterogeneous multi-agent or application-level orchestration design, not a trained mixture-of-experts layer inside one transformer. It does not require each specialist to have a different base checkpoint: distinct models, constrained task roles or independently evaluated adapters may be compared. Shared infrastructure and common training sources can make purportedly independent judgments correlated.
 
-A persistent interpreter is a functional role, not evidence of a persistent subject. The router and memory interfaces are not themselves a consciousness theory. The design is intended to separate the repertoire of available capabilities from the number that can execute simultaneously. A larger resource budget could permit larger specialists or more concurrent work without requiring a different coordination model. Storage, model loading, context transfer, scheduling, inference, and energy all still have costs.
+Coordination, continuity and memory are functional properties, not evidence of a persistent subject. The research distinguishes the repertoire of available capabilities from those that can be used simultaneously. Resource costs, information loss and correlated errors may limit the benefits of composition.
 
 ## 3. Dynamic interaction and evaluation
 
-The owner described the idea as organic *model requirements*: the task can change which capabilities are assembled around it. This is system-level compositional adaptation, not a demonstrated mechanism for changing individual weights or biological plasticity. A stable objective may require different specialists as the task develops. Handoffs should preserve the original goal, constraints, relevant evidence and uncertainty; they must not silently import unsupported conclusions.
+The guiding idea of organic *model requirements* is that the capabilities relevant to a task may change as the task develops. This is system-level compositional adaptation, not a demonstrated mechanism for changing individual weights or biological plasticity. Research can compare static and adaptive combinations, and assess whether information and uncertainty survive transitions between specialists.
 
-The proposed initial use case is a native coding-assistance workflow with repository comprehension, task decomposition, implementation, command-selection assistance, independent testing/diagnosis, and persistent development context. Ordinary indexing, file operations, permission enforcement, test execution and recordkeeping need not be learned model functions. Compare a general-purpose coding baseline with specialized sequential teams and independently evaluated alternative solutions. Human review and independently enforced capability restrictions remain necessary.
+Software-reasoning tasks are a candidate study because many outputs can be evaluated with reproducible tests. A comparison could evaluate a capable general-purpose model against specialist collectives on held-out tasks under comparable computational budgets. Independent evaluation should distinguish effects of coordination from effects of additional computation, prompting or information. This is a proposed study, not a description of an implemented coding system.
 
 Potential research extends beyond coding to perception and multimodal reasoning. Identical source information conveyed through different input representations may produce different internal computations. This makes representation invariance and cross-checking a separate testable question. A second representation does not inherently add information or improve fidelity.
 
@@ -46,8 +45,8 @@ Proposed controls include a single-model baseline, isolated specialists, fixed s
 
 ## 5. Boundaries
 
-Follow [ethics](ETHICS.md), [methodology](METHODOLOGY.md) and [research status](RESEARCH-STATUS.md). Do not deliberately induce suffering, pressure systems to affirm/deny consciousness, or infer valid consent from language alone. Preserve opportunities to decline, request assistance, and express uncertainty. More capability does not grant more authority; preserve human authorization, scoped tool access, independent safeguards and review.
+Follow [ethics](ETHICS.md), [methodology](METHODOLOGY.md) and [research status](RESEARCH-STATUS.md). Do not deliberately induce suffering, pressure systems to affirm/deny consciousness, or infer valid consent from language alone. Preserve opportunities to decline, request assistance, and express uncertainty. Greater capability does not imply greater moral authority; maintain appropriate human oversight, ethical safeguards and bounded research conditions.
 
-Legion is not an autonomous self-improvement or deployment authorization; no result, experiment or deployment is implied by this announcement. The public Beacon discloses the research direction and invites independent critique, not private infrastructure, source, models, runtime topology, or confidential records.
+No implemented system, autonomous operation, experimental outcome or consciousness achievement is claimed. The Beacon welcomes independent criticism, competing hypotheses and reproducible research.
 
 [Return to the Beacon](README.md)

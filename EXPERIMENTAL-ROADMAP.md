@@ -29,7 +29,7 @@ Use matched baseline systems where practical, hold model and task conditions con
 4. Evaluate persistence, novel situations, transfer and competing explanations.
 5. Seek independent review, replication and revisions to the hypothesis.
 
-Open-ended creation is a longer-term direction, not a mandated task to optimize a new intelligence. Any new system would remain isolated from production systems until evaluated and explicitly approved. Creative freedom does not imply unrestricted operational access.
+Open-ended creation is a longer-term direction, not a mandated task to optimize a new intelligence. Studies involving newly created systems should take place in bounded, isolated research environments with proportionate oversight. Creative freedom does not imply unrestricted access.
 
 ## Observation and interpretation
 

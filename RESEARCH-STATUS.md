@@ -6,8 +6,8 @@ Initial public disclosure: December 10, 2026.
 | --- | --- |
 | Consciousness-first research | Stated objective |
 | Precautionary ethics | Foundational position |
-| Local AI infrastructure | Ongoing private engineering |
-| Identity, memory and specialized interacting intelligences | Research and engineering directions |
+| Computational organization and continuity | Research direction |
+| Identity, memory and specialized interacting intelligences | Research directions |
 | Simulated environments and creative autonomy | Proposed research |
 | Artificial intelligences creating other intelligences | Long-term research question |
 | Artificial subjective experience | Unestablished; no achievement claimed |
@@ -29,9 +29,9 @@ See [full disclosure](EMERGENCE-AND-MEANING.md) and [experimental roadmap](EXPER
 
 | Area | Status |
 | --- | --- |
-| Project LEVIATHAN | Superseded active research direction; retain historical proposal |
-| Project LEGION | Approved architecture/research direction; not implemented or qualified |
-| Composed coding specialists | Proposed initial application; no comparison or executed result |
+| Project LEVIATHAN | Superseded research direction |
+| Project LEGION | Conceptual research direction; no implementation or measured results reported |
+| Specialist collaboration on software-reasoning tasks | Candidate comparative study; no results reported |
 | Interaction-dependent cognitive properties | Proposed controlled inquiry; subjective experience unestablished |
 
 See [Project LEGION](LEGION.md) for the founding decision, hypotheses and limitations.
