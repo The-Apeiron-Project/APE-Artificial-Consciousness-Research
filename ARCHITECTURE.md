@@ -1,6 +1,6 @@
 # Conceptual research architecture
 
-This document describes relationships between research concepts, not a system specification. The question is whether different configurations of informational processes produce distinct functional properties, and whether those properties can inform the study of consciousness.
+Apeiron (APE or Ape) is the artificial intelligence system being developed by The Apeiron Project. This document describes the relationships among candidate research concepts relevant to Ape's development, not a system specification or inventory of verified capabilities. The question is whether different configurations of informational processes produce distinct functional properties, and whether those properties can inform the study of consciousness.
 
 ## 1. Capabilities as objects of inquiry
 

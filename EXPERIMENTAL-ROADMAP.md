@@ -6,6 +6,8 @@
 
 ## Research objective
 
+Apeiron (APE or Ape) is the project's artificial intelligence system under development. This roadmap describes proposed studies relevant to Ape and potential comparison systems. It does not report established properties of Ape or require the experiments to depend on one particular implementation.
+
 Investigate whether grounded, persistent and interacting abstract priorities produce distinctive functional properties beyond those explained by ordinary prompting or isolated capabilities. These experiments cannot establish phenomenal consciousness directly. They can evaluate premises of the proposed framework and identify where it fails.
 
 ## Study design

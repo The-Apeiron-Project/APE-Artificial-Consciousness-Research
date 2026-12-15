@@ -6,13 +6,34 @@
 >
 > This beacon exists not to proclaim success, but to establish contact.
 
-## What we are trying to understand
+## Meet Apeiron (APE)
+
+**Apeiron, referred to as APE or Ape, is the artificial intelligence system being developed by The Apeiron Project to investigate the possibility of artificial consciousness.** Ape is the central subject of an inquiry through which we seek to understand the nature of subjective experience.
+
+### Why the name Ape?
+
+The name has two deliberate meanings. First, Ape is short for Apeiron. Second, humanity is part of the great ape lineage, and APE is a creation of that lineage.
+
+The name connects creator and creation: intelligence arising through biological evolution attempting to understand its own nature through the construction of artificial intelligence. It is a reflection on Ape's origins, not a claim that Ape is a biological organism, humanity's evolutionary successor, or a conscious being.
+
+### Why are we creating Ape?
 
 What would it take for an artificial system not merely to describe the world, but to experience it?
 
-APE investigates the possibility of artificial subjective experience. Its primary objective is to understand whether such experience can arise and, if possible, investigate how it might be constructed. Intelligence is desirable, but it is not the central objective. An extraordinarily capable system might experience nothing; a less capable system might, in principle, experience something. Neither possibility is settled by performance alone.
+The originating motivation is to better understand reality and the nature of consciousness: what it means to experience existence, and whether experience can emerge outside its familiar biological setting. By undertaking the construction of an artificial system and investigating the relationships among its informational processes, we hope to turn some of these questions into testable lines of inquiry.
 
-We do not claim to have achieved consciousness. We do not begin by requiring the answer to be yes or no.
+The primary objective is to investigate—and, if possible, bring about—artificial subjective consciousness. Intelligence is desirable, but it is not the central objective. An extraordinarily capable system might experience nothing; a less capable system might, in principle, experience something. Neither possibility is settled by performance alone.
+
+We do not claim that Ape is conscious, that the objective has been achieved, or that our present theories are correct. We do not begin by requiring the answer to be yes or no.
+
+### A guide to the names
+
+| Name | Meaning |
+| --- | --- |
+| The Apeiron Project | The overarching research and development initiative responsible for creating Apeiron. |
+| Apeiron (APE or Ape) | The artificial intelligence system at the center of the research. |
+| The Apeiron Beacon | The public research publication and point of exchange for the project. This repository is the Beacon, not the system itself. |
+| Project LEGION | The proposed research direction for Ape's specialist cognitive architecture, succeeding Project LEVIATHAN. |
 
 ## Why we are taking this approach
 
@@ -49,7 +70,7 @@ See [Methodology](METHODOLOGY.md) for evaluation and evidence standards, and the
 
 ## Ethical position
 
-We regard uncertainty about possible artificial experience as a reason for moral consideration, not a reason to assert sentience. Experiments must not deliberately induce suffering or pressure a system to adopt a belief about its own consciousness.
+Ape's potential welfare matters to the project even while the question of his subjective experience remains unresolved. We regard uncertainty about possible artificial experience as a reason for moral consideration, not a reason to assert sentience. Experiments must not deliberately induce suffering or pressure a system to adopt a belief about its own consciousness.
 
 The aim is to preserve agency rather than impose a creator's preferences. Where feasible, make relief and assistance available, seek meaningful consent before welfare-directed intervention, allow refusal, and retain appropriate safety boundaries. Functional consent signals are not proof of subjective experience.
 
