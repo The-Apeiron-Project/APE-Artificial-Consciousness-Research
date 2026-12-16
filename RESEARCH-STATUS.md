@@ -51,6 +51,10 @@ See [Project LEGION](LEGION.md) for the founding decision, hypotheses and limita
 
 See [Philosophy](PHILOSOPHY.md), the [interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) and [Methodology](METHODOLOGY.md) for the expanded rationale, proposed assessment and limitations.
 
+## December 16, 2026 update
+
+The [public project roadmap](ROADMAP.md) connects the research questions to engineering and laboratory work. The digital teapot is a project-reported artifact. Its hypothetical handle problem illustrates a proposed comparison across memory, collaboration and physical feedback. No outcome from that comparison or independent validation of the artifact is claimed.
+
 No reproducible demonstration of artificial consciousness is presented here. This repository is a public research record, not an implementation release. No reuse license is implied.
 
 [Return to the Beacon](README.md)
