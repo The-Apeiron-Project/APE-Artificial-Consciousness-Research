@@ -12,6 +12,8 @@
 
 **Apeiron, referred to as APE or Ape, is the artificial intelligence system being developed by The Apeiron Project to investigate the possibility of artificial consciousness.** Ape is the central subject of an inquiry through which we seek to understand the nature of subjective experience.
 
+**[How the Apeiron projects fit together](ROADMAP.md)** follows a single design problem from a digital teapot to a proposed physical test. It shows why we study memory, specialist collaboration and independent judgment together, and where each project stands.
+
 ### Why the name Ape?
 
 The name has two deliberate meanings. First, Ape is short for Apeiron. Second, humanity is part of the great ape lineage, and APE is a creation of that lineage.
@@ -82,6 +84,7 @@ The aim is to preserve agency rather than impose a creator's preferences. Where 
 
 | Start here | Further inquiry |
 | --- | --- |
+| [Public project roadmap](ROADMAP.md) | How the research programs, engineering tools and physical laboratory support the same inquiry |
 | [Philosophy](PHILOSOPHY.md) | Why consciousness, interaction, meaning and agency are central |
 | [Interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) | What the proposed organization-first hypothesis predicts, and where it could fail |
 | [Emergence, meaning and embodied selfhood](EMERGENCE-AND-MEANING.md) | December 13 exploratory disclosure on functional and felt significance |
