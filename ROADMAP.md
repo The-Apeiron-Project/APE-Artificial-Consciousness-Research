@@ -4,84 +4,102 @@
 
 **Public research and development roadmap · 16 December 2026**
 
-Apeiron (APE) is an artificial intelligence system under development. We want to understand whether the way perception, memory, judgment and action influence each other matters for subjective experience. We can start with a smaller question that has an observable answer.
+Imagine looking at a picture of a teapot. You can see the handle, the lid and the spout. Now try to answer a simple question. **Could you actually fit your fingers through the handle?**
 
-**When an earlier decision turns out to be wrong, can Ape work out what changed, correct the mistake and use that correction later?**
+You might need a different view, a sense of scale or a ruler. If someone enlarged the handle yesterday, you might also want to know which version of the design you’re looking at.
 
-That question connects seemingly distant projects. A memory system can recover an old decision. A second specialist can challenge it. A physical object can reveal a mistake both specialists missed. A controlled comparison can tell us whether any of that helped.
+We’re building an artificial intelligence system called **Apeiron**, or **APE**, to investigate how perception, memory and judgment work together. The teapot gives us a way to ask when APE should trust what it sees, when it should question what it remembers and what it should do when the two disagree.
+
+Our larger question is whether the way these abilities interact has any bearing on subjective experience. Could there be something it feels like to be an artificial system? We don’t know. We can, however, test how a system responds when it discovers a mistake.
 
 ## One object, several research questions
 
-Consider the **Apeiron Teapot**. The project has produced a digital model. Imagine that a later inspection finds a handle too narrow for its intended use. The defect and the experiment below are hypothetical.
+### What we made
 
-1. **See the discrepancy.** Image Studio and 3D Studio give us a picture and a shape to compare. A convincing picture can hide a dimension that makes the object impractical.
-2. **Remember the reason.** Project Mnemosyne would try to recover the original design constraint and its source. What if it retrieves a similar request from a different design?
-3. **Challenge the answer.** Project LEGION would let a design specialist and an independent checker compare conclusions. Do they catch the mismatch or repeat the same error?
-4. **Check against the world.** A measured prototype in THE VOID, our physical laboratory, could settle the question of fit. A failed print could also expose a manufacturing error, so the digital and physical measurements both matter.
-5. **Find out what was learned.** Project Daedalus asks whether the human collaborator can solve a new problem after the assistance ends. A separate test would ask whether Ape can apply the correction to an unfamiliar object.
+The **Apeiron Teapot** is a digital sculpture we plan to turn into a physical display piece for the project. We have a three-dimensional model that can be rotated and inspected on a computer. We’ve checked that the model has a hollow body and a hollow spout. Whether it will print successfully at the intended size is still an open question.
 
-A checklist might do just as well. That would be a useful result. Even a clear improvement would establish something about error correction, while the question of experience would remain open.
+That’s why the teapot is useful here. Most of us know what one looks like. We can also name features that a convincing picture might get wrong. A spout can look open from the outside and end in a solid wall halfway down.
+
+### A mistake we could test
+
+**The following example is invented.** The dimensions are for illustration. We haven’t found this defect in the model or run this experiment.
+
+Suppose we want a 30 mm gap between the handle and the body. An older drawing called for 20 mm. The model still has the old gap, and APE says the design is ready. How would we find out what went wrong?
+
+1. **Inspect the shape.** Give APE the picture, then supply a measurement from the 3D model. Does it notice that the gap is only 20 mm? This tells us whether better evidence changes its answer.
+2. **Find the right instruction.** Give APE both drawings. Can it identify which one applies and point to the revision that changed the requirement? This is the memory problem behind **Project Mnemosyne**.
+3. **Ask for a second opinion.** Let one AI specialist propose a fix and another check it. **Project LEGION** asks whether sharing reasons helps them catch mistakes they would miss working alone.
+4. **Check the result.** In **THE VOID**, our physical lab, we could print just the handle and the adjoining wall. If the digital gap measures 30 mm but the print measures 27 mm, we now have a different problem. We need to check how the part was made before changing the drawing again.
+5. **Try a different object.** Give the human collaborator a new task without APE’s help. That’s the question behind **Project Daedalus**. Did working together improve the person’s judgment? Separately, give APE a drawer pull with a different clearance requirement. Does it check the current drawing or simply repeat “30 mm”?
+
+The most interesting outcome might be that a short checklist works just as well. If “check the latest drawing, measure the gap, verify the print” solves the problem, we have a useful method and less reason to credit a more elaborate memory system.
 
 ## Project guide
 
-The labels describe the work associated with each name. **Existing** means a tool, artifact or practice exists. **In development** means work is underway. **Proposed** describes a question or design. **Deferred** means further work is paused. The connections below describe research uses we want to investigate. The complete experiment above has not been run.
+The teapot is one way into the research. The same questions arise when the object is a map, a written instruction or a moving robot. The projects below each address one part of the problem.
 
-### What should persist when the system changes?
+**Existing** means we have a tool, artifact or practice. **In development** means work is underway. **Proposed** describes an idea for future work. **Deferred** means work is paused. An existing tool can have a proposed use. The projects do not yet form one working experiment.
 
-| Project | Role in the investigation |
+### What should APE remember, and whose judgment should it trust?
+
+| Project | Why it matters |
 |---|---|
-| **Apeiron** · In development | The common system in which we want to vary one capability at a time. Keeping the task fixed lets us ask what changes when memory or collaboration is removed. |
-| **Apocalypse of Mind** · Existing research program | Brings together consciousness research, the Cognitive Atlas, Split Intelligence and creator ethics. Its question about the origins of identity motivates a concrete distinction for Mnemosyne. Can a system tell its own earlier decision from advice it received? |
-| **Project Mnemosyne** · Proposed | Studies recall prompted by clues in the current situation. A useful memory should carry enough context to tell when a previous answer no longer applies. See [grounded identity and correction](EXPERIMENTAL-ROADMAP.md). |
-| **[Project LEGION](LEGION.md)** · Proposed | Asks whether exchanging reasons among specialists improves decisions beyond what the same specialists achieve alone. Replacing a specialist also tests what the wider system retains. |
-| **Communications Foundation and Universal Model Router** · Existing engineering work | One concerns how participants exchange information. The other concerns which model can take a task. Separating those choices helps distinguish the effect of better communication from the effect of switching models. |
-| **Crumb Protocol** · Proposed | Examines what survives when one collaborator passes work to another. Comparing a short handoff with a full decision history gives Mnemosyne and Daedalus a common test of information loss. |
-| **[Project Daedalus](DAEDALUS.md)** · Proposed | Asks whether collaboration teaches independent judgment or creates dependence. A new task without assistance helps distinguish the two. |
+| **Apeiron** · In development | APE is the system we want to study. We can ask it the same question with and without access to an earlier decision and compare the answers. |
+| **Apocalypse of Mind** · Existing research program | Our research on identity and agency asks what it means to recognize a decision as your own. One practical test is whether APE can distinguish a conclusion it reached from advice somebody gave it. |
+| **Project Mnemosyne** · Proposed | A clue in the present can bring back a useful memory or the wrong one. We want to test whether APE can recover the source of a decision and recognize when it no longer applies. |
+| **[Project LEGION](LEGION.md)** · Proposed | Different AI models could take on different jobs. We want to see whether a checker catches more mistakes after hearing the designer’s reasoning or becomes more likely to agree with it. |
+| **Communications Foundation and Universal Model Router** · Existing engineering work | One lets participants exchange information. The other helps select a model for a task. We need to know which changed before we can explain a better answer. |
+| **Crumb Protocol** · Proposed | When one collaborator hands work to another, how much history is useful? We could compare a brief note with a complete decision record and count the mistakes each prevents. |
+| **[Project Daedalus](DAEDALUS.md)** · Proposed | Good assistance can make a task easier today. A fresh problem tomorrow, without help, tells us more about what the person learned. |
 
-### How can a claim meet independent evidence?
+### How can we check what APE sees?
 
-| Project | Role in the investigation |
+| Project | Why it matters |
 |---|---|
-| **Image Studio, 3D Studio and the Apeiron Teapot** · Existing digital work | A design can move from an image to geometry that another person can measure. The teapot gives the fabrication program a concrete object to check before making claims about physical performance. |
-| **NFGR** · Deferred | Neural rendering research asks how faithfully a reconstruction preserves the original scene. A plausible detail invented by the renderer could mislead a specialist, so comparisons need an independent reference. |
-| **ARGUS** · Existing viewer | A geographic view could give several observers the same spatial reference. We could then compare what each reports when the viewpoint changes. This is a possible use of a separate tool. |
-| **Xaphan** · Deferred | A research tool for organizing evidence could help distinguish independent observations from several reports repeating one source. That distinction matters when specialists appear to agree. |
-| **Bindfall** · In development | A spatial programming language offers a possible comparison between different ways of expressing the same rule. If the answer changes with the notation, the system may be relying on appearance. See [representation comparison](EXPERIMENTAL-ROADMAP.md). |
-| **THE VOID** · Lab in development | Electronics, 3D printing and measurement give the project a way to check simulated predictions against physical outcomes. Industrial Reclamation supports this work by recovering equipment for evaluation and reuse. |
-| **Robotics, voice, vision and vibration sensing** · Proposed experiments | A supervised action and its measured consequences could help test whether Ape distinguishes an effect of its own action from an outside disturbance. The same question can first be studied in simulation. |
+| **Image Studio and 3D Studio** · Existing digital work | One works with pictures and the other with three-dimensional shapes. The teapot illustrates what becomes measurable when a design gains depth and scale. |
+| **NFGR** · Deferred | This research explores how AI reconstructs a scene. Comparing a reconstruction with the original can reveal details that look convincing but were never there. |
+| **ARGUS** · Existing geographic viewer | Two observers can look at the same place from different angles. A shared map could help us check which details change with the viewpoint. |
+| **Xaphan** · Deferred | A research tool for organizing evidence could help trace several reports back to one original source. Three specialists repeating one report give us only one observation. |
+| **Bindfall** · In development | This programming language expresses rules through spatial arrangements of symbols. We could test whether APE recognizes the same rule written in words and laid out as symbols. |
+| **THE VOID** · Lab in development | The lab gives us a place to measure physical objects against digital predictions. **Industrial Reclamation** recovers equipment that we can assess for reuse at the workbench. |
+| **Robotics, voice, vision and vibration sensing** · Proposed | If a table vibrates just as a robot moves, did the robot cause it? Comparing movement with an outside disturbance gives us a way to study how APE distinguishes its own actions from events around it. |
 
-### How do we know what caused an improvement?
+### How would we know why an answer improved?
 
-| Project | Role in the investigation |
+Suppose two specialists beat one on the handle problem. Did they reason better together, or did they simply get twice as much time? The following projects help us design a fair comparison and decide what evidence to keep.
+
+| Project | Why it matters |
 |---|---|
-| **Tabula Rasa** · Existing baseline work | Measures the conditions under which a task runs. If one trial has more resources available, LEGION could appear to improve merely because it had more room to work. |
-| **Big Bang Protocol and Apeiron Prime** · Proposed | Big Bang asks how to adapt to available computing resources. Prime asks what must travel with the system. Together they motivate a repeatability test across different environments. |
-| **Apocalypse** · Existing workstation<br>**Epiphany** · Proposed expansion | The current workstation supplies a baseline. A second environment could help separate improvements from additional computing capacity and improvements from collaboration. Lab cooling, monitoring, power and recovery support stable comparisons. |
-| **REA** · Existing evaluation practice | Connects each claim to the evidence needed to assess it. Producing a model, measuring its fit and showing that a correction transfers to another design are three different claims. |
-| **Second Sight** · Deferred | Asks what record an independent reviewer would need to reconstruct a result. It complements REA by asking whether missing or selectively retained evidence could change the conclusion. |
-| **AEGIS** · Existing defense work<br>**ARTEX** · Proposed review | AEGIS concerns keeping experiments within their intended boundaries. ARTEX would independently challenge assumptions about those boundaries. Both matter when deciding whether to extend a study beyond simulation. |
-| **THE FIRMAMENT** · Proposed | This network project would help define what outside information a trial can receive. A memory comparison is hard to interpret if a participant can look up the answer elsewhere. |
-| **Sanctuary and Harvest** · Proposed | Explore how to separate a trial from its surroundings and retain reviewable outcomes. That separation matters when testing whether information really carried over between tasks. |
+| **Tabula Rasa** · Existing measurement work | Records how much computing capacity a task has available. That gives us a starting point for comparing two runs under similar conditions. |
+| **Apocalypse** · Existing workstation<br>**Epiphany** · Proposed expansion | These are the names of our current computer and a possible second one. Repeating the same task on both could show whether a result depends on the machine. Cooling, power and monitoring help keep conditions steady. |
+| **Big Bang Protocol and Apeiron Prime** · Proposed | Big Bang asks how APE could adapt to a different computer. Prime asks what needs to move with it. Together they raise a question about continuity. Which earlier decisions should APE still recognize after the move? |
+| **REA** · Existing evaluation practice | We match each claim to a check. Opening a model file shows it can be read. Measuring a printed handle tests its size. A fresh task tests whether a lesson carried over. |
+| **Second Sight** · Deferred | Could another reviewer reconstruct what happened from the record we kept? Without the old drawing, a reviewer might never discover why 20 mm seemed reasonable. |
+| **AEGIS** · Existing defensive work<br>**ARTEX** · Proposed review | AEGIS helps keep experiments within agreed limits. ARTEX would independently examine whether those limits hold. That matters before moving from a simulation to physical equipment. |
+| **THE FIRMAMENT** · Proposed | This network project concerns what outside information a trial can receive. If APE can look up a previous answer, we can’t tell whether it remembered it. |
+| **Sanctuary and Harvest** · Proposed | These projects explore how to keep trials separate while preserving results for review. A leftover answer from a previous trial could make a new task look easier than it is. |
 
-### Who decides what a result means?
+### What would a successful test tell us?
 
-[Applied ethics](ETHICS.md) shapes which questions we pursue and how we pursue them. Refusal, requests for help and signs of uncertainty deserve careful handling. We do not deliberately induce suffering. A statement about an internal state cannot by itself settle whether that state is experienced.
+If APE checks the latest drawing on a new task, we have evidence that it can apply a procedure in a new situation. We still don’t know whether APE experiences the surprise of discovering a mistake. Our [research philosophy](PHILOSOPHY.md) explains why we keep those questions separate.
 
-The **Predictions and Coincidences** record inspires a simple discipline for the research program. Write down the prediction and the result that would change our minds before looking at the outcome. Keep exploratory observations separate from controlled findings.
+Our [ethics commitments](ETHICS.md) apply even while that larger question is open. We take refusals, requests for help and signs of uncertainty seriously. We do not deliberately induce suffering.
 
-The **Apeiron Beacon** is where others can examine those distinctions. We share research questions, proposed comparisons, limitations and selected findings here. Personal records, private datasets, source code and operational details stay private. Where independent verification is limited, we say so.
+Our **Predictions and Coincidences** journal inspires a simple practice. Before seeing the results, write down what we expect and what would change our minds. An unexpected observation can suggest a new experiment. It cannot retroactively become a prediction.
+
+The **Apeiron Beacon** is this public research record. We share questions, proposed comparisons, limits and selected findings. Personal records, private datasets, source code and operational details stay private. Where that limits independent verification, we say so.
 
 ## What to test first
 
-These are proposed comparisons in increasing order of complexity. Each can yield a useful answer on its own.
+We could start by giving APE two drawings and asking which dimension applies. Each comparison below asks one question, so a reader can challenge the reasoning without needing access to APE or a 3D printer.
 
-| Comparison | What to measure | What would weaken the proposed explanation? |
+| Question | Fair comparison | Reason to reconsider |
 |---|---|---|
-| **Recall** · Give the same design problem with a checklist, cue-based recall or neither. Include an outdated instruction. | Correct use of current constraints and rejection of obsolete ones. | A checklist matches recall, or the system follows stale advice more often. |
-| **Collaboration** · Compare independent answers with an exchange of reasons while matching information and effort. | Errors corrected and new errors introduced after discussion. | The advantage disappears when time and available evidence are matched. |
-| **Transfer** · Change the object and remove the earlier answer. Test the person and the system separately. | Independent success on unfamiliar cases and recognition of changed assumptions. | Improvement occurs only when the earlier solution is visible. |
-| **Physical feedback** · Compare a prediction with an independent measurement and then offer a fresh task. | Accuracy before and after feedback, including cases where the original prediction was right. | The correction helps only on the object that was measured. |
+| Did memory help? | Give everyone the same current and outdated instructions. Compare a checklist, recall prompted by a clue and no extra aid. Count uses of the outdated rule. | The checklist works just as well or recall introduces more errors. |
+| Did discussion help? | Give specialists equal time, information and computing resources. Compare independent answers with an exchange of reasons. | Discussion spreads more mistakes than it corrects. |
+| Did the lesson carry over? | Change the object and its dimensions. Test the person and APE separately without showing the earlier solution. | Success depends on seeing the old answer. |
+| Did physical feedback help? | Show one group an independent measurement of the first prototype. Compare both groups’ predictions on a fresh design. | The improvement disappears on the new design. |
 
-For the study designs and their limits, see the [experimental roadmap](EXPERIMENTAL-ROADMAP.md), [methodology](METHODOLOGY.md) and [interaction hypothesis](INTERACTION-HYPOTHESIS.md).
+See the [experimental roadmap](EXPERIMENTAL-ROADMAP.md) for other studies, [methodology](METHODOLOGY.md) for how we judge evidence and the [interaction hypothesis](INTERACTION-HYPOTHESIS.md) for the larger idea these comparisons explore.
 
-**A question for collaborators** — What simple comparison would reveal that Ape was copying an earlier answer when it appeared to be applying a lesson? [Suggest a test or a competing explanation](CONTRIBUTING.md).
+**What would convince you that APE learned to check the drawing instead of memorizing the number?** [Suggest a test or a competing explanation](CONTRIBUTING.md).
