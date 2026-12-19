@@ -55,6 +55,10 @@ See [Philosophy](PHILOSOPHY.md), the [interaction-based hypothesis](INTERACTION-
 
 The [public project roadmap](ROADMAP.md) connects the research questions to engineering and laboratory work. The digital teapot is a project-reported artifact. Its hypothetical handle problem illustrates a proposed comparison across memory, collaboration and physical feedback. No outcome from that comparison or independent validation of the artifact is claimed.
 
+## December 19, 2026 update
+
+The [research index](RESEARCH-INDEX.md) adds a retrospective ChatGPT logic audit, a documentary comparison and a teapot case study. Engineering observations are project reports. Model assembly, tournament comparisons and specialist training remain proposals. The essays describe positions open to debate.
+
 No reproducible demonstration of artificial consciousness is presented here. This repository is a public research record, not an implementation release. No reuse license is implied.
 
 [Return to the Beacon](README.md)
