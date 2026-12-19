@@ -82,6 +82,8 @@ The aim is to preserve agency rather than impose a creator's preferences. Where 
 
 ## Research documents
 
+**[Research index](RESEARCH-INDEX.md)** groups findings, engineering notes, proposed experiments and essays by evidence type.
+
 | Start here | Further inquiry |
 | --- | --- |
 | [Public project roadmap](ROADMAP.md) | How the research programs, engineering tools and physical laboratory support the same inquiry |
