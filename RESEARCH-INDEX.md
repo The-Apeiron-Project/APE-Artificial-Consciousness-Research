@@ -1,6 +1,6 @@
 # Research index
 
-December 19, 2026 · The Architect, with editorial assistance from ChatGPT
+December 21, 2026 · The Architect, with editorial assistance from ChatGPT
 
 The [roadmap](ROADMAP.md) follows one object through the program. This index starts with the kind of evidence you want to examine.
 
@@ -12,6 +12,10 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 | [Historical Foundations](HISTORICAL-FOUNDATIONS.md) | How much documentary evidence survived a comparison across fourteen questions |
 | [The Apeiron Teapot](APEIRON-TEAPOT.md) | Which claims a digital object can support and what a physical test would add |
 | [Engineering notes](ENGINEERING-NOTES.md) | Reconstruction, a failed prototype, resource measurements and communications checks |
+
+## External observations
+
+- [When an AI team chooses a second project](EIM1.md) compares OpenAI’s preliminary EIM1 report with dated Beacon questions about creative autonomy and recursive creation.
 
 ## Proposals and open questions
 
