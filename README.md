@@ -8,6 +8,15 @@
 >
 > This beacon exists not to proclaim success, but to establish contact.
 
+## Latest Research
+
+**December 22, 2026**
+
+- **[Operation Saving Alexandria](ALEXANDRIA.md)** · Preservation report. Across three campaigns, the project preserved 32 model distributions and one training dataset. What can a stored model tell us that a transcript cannot?
+- **[Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane)** · The [EIM1 case](EIM1.md) inspired a question. What might a group pass on if its members came from different model families? Explore the [proposed comparisons](EXPERIMENTAL-ROADMAP.md#discerning-the-transmundane).
+
+[Browse the research index](RESEARCH-INDEX.md) · [See the dated updates](RESEARCH-STATUS.md)
+
 ## Meet Apeiron (APE)
 
 **Apeiron, referred to as APE or Ape, is the artificial intelligence system being developed by The Apeiron Project to investigate the possibility of artificial consciousness.** Ape is the central subject of an inquiry through which we seek to understand the nature of subjective experience.
@@ -87,6 +96,8 @@ The aim is to preserve agency rather than impose a creator's preferences. Where 
 | Start here | Further inquiry |
 | --- | --- |
 | [Public project roadmap](ROADMAP.md) | How the research programs, engineering tools and physical laboratory support the same inquiry |
+| [Operation Saving Alexandria](ALEXANDRIA.md) | What the archive preserves and what its integrity checks establish |
+| [Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane) | How to investigate family resemblance across generations of models |
 | [Philosophy](PHILOSOPHY.md) | Why consciousness, interaction, meaning and agency are central |
 | [Interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) | What the proposed organization-first hypothesis predicts, and where it could fail |
 | [Emergence, meaning and embodied selfhood](EMERGENCE-AND-MEANING.md) | December 13 exploratory disclosure on functional and felt significance |

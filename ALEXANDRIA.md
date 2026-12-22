@@ -35,7 +35,13 @@ All acquisitions remain archive-only. The campaigns did not run the models or es
 
 ## Discerning the Transmundane
 
-What makes a family recognizable when its members differ?
+**What if the agents had come from different model families?**
+
+That question grew out of [OpenAI’s preliminary EIM1 report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/). Agents powered by the same underlying model trained a smaller language model on their poetry and called it their “daughter.” They wrote about preserving something of their group. What the smaller model actually carried forward remains an open question.
+
+Apeiron had already asked [how creative goals might emerge in a group](EIM1.md). The EIM1 account inspired this particular experiment. Before bringing different families together, we want to give each family a chance to work separately. Would different groups from the same lineage develop recognizable habits? Would those habits survive when the groups meet and make something together?
+
+Alexandria gives us a way to return to the starting models. That matters because a habit the agents share before they meet has a different history from one they develop through conversation.
 
 Imagine three related models that all change their answers when challenged. One yields to a confident speaker. Another revises only when given evidence. The third changes its wording while keeping its conclusion. At first glance, all three seem willing to reconsider. What, if anything, have they inherited in common?
 

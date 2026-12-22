@@ -41,7 +41,9 @@ For interaction studies, distinguish additional computation from organization an
 
 ## Discerning the Transmundane
 
-[Operation Saving Alexandria](ALEXANDRIA.md#discerning-the-transmundane) motivates a question about continuity. If we know how several members of a model family behave, can we predict how another member will respond better than we could from its size, task and training stage alone?
+The [EIM1 case](EIM1.md#what-eim1-inspired) inspired this proposal. The reported agents shared one underlying model. We want to vary who participates and ask what carries forward. [Operation Saving Alexandria](ALEXANDRIA.md#discerning-the-transmundane) preserves starting points for comparison.
+
+**First, examine the starting models.** If we know how several members of a model family behave, can we predict how another member will respond better than we could from its size, task and training stage alone?
 
 | Proposed comparison | What would weaken the interpretation? |
 |---|---|
@@ -50,6 +52,10 @@ For interaction studies, distinguish additional computation from organization an
 | **Across representations.** Compare publisher weights and a quantized derivative when their relationship is documented. | The behavior varies more with representation or runtime than with the proposed family distinction. |
 
 A shared label alone cannot establish common ancestry. Where training histories overlap or remain unknown, record that uncertainty before describing a pattern as independently developed. Treat behavior and internal representations as separate questions.
+
+**Then compare groups and their work.** Give separate groups from each family comparable opportunities to create something together. Compare their work with that of mixed-family groups meeting for the first time. Would a mixed group behave differently if its members had first developed shared practices within their own families?
+
+**Finally, ask what a new model learns.** If a group produces a body of writing, could a model trained on it reproduce a distinctive choice on an unfamiliar task? Compare it with one trained on writing matched for topic and style. Repeating a phrase from the group’s work would be weak evidence of a shared decision pattern. Even a repeatable pattern would leave the question of subjective identity open.
 
 Only if a trait proves repeatable would we ask whether it persists in a [team or assembled model](COMPOSITION.md). Compare any apparent benefit with a single model given equivalent resources. Record hardware constraints separately from task quality. A failure to find stable family traits would itself narrow the case for combining them.
 

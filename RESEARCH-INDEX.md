@@ -20,7 +20,7 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 
 ## Proposals and open questions
 
-- [Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane) asks which behavioral traits survive changes within a model family and which recur across families.
+- [Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane) grew out of the [EIM1 case](EIM1.md#what-eim1-inspired). What might groups from different lineages create together and pass on?
 - [From hardware to a team](COMPOSITION.md) connects the Big Bang Protocol, LEGION, the Genesis Assembler and a Rattle specialist.
 - [Legion Games](LEGION-GAMES.md) proposes solo and team comparisons, including David vs. Goliath.
 - [Who can exercise a choice?](CHOICE.md) explores sovereignty, digital socialism and the ethics of assistance.
