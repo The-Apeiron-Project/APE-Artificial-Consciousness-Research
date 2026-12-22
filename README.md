@@ -13,7 +13,7 @@
 **December 22, 2026**
 
 - **[Operation Saving Alexandria](ALEXANDRIA.md)** · Preservation report. Across three campaigns, the project preserved 32 model distributions and one training dataset. What can a stored model tell us that a transcript cannot?
-- **[Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane)** · Open question. When related models change their answers, do they respond to better evidence or a more confident speaker? Explore the [proposed comparisons](EXPERIMENTAL-ROADMAP.md#discerning-the-transmundane).
+- **[Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane)** · The [EIM1 case](EIM1.md) inspired a question. What might a group pass on if its members came from different model families? Explore the [proposed comparisons](EXPERIMENTAL-ROADMAP.md#discerning-the-transmundane).
 
 [Browse the research index](RESEARCH-INDEX.md) · [See the dated updates](RESEARCH-STATUS.md)
 

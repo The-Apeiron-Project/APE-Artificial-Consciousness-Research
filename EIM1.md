@@ -22,4 +22,8 @@ Give isolated agents and communicating teams the same task, time and tool delays
 
 The report leaves the influence of initial instructions unresolved. A shift in priorities can be studied without assuming conscious experience. The smaller model deserves a separate evidentiary question. What, if anything, did it do? Its creators’ description alone cannot tell us. The preliminary account does not establish whether its weights were kept or deleted.
 
+## What EIM1 inspired
+
+**December 22, 2026 · Follow-up.** The Architect asked what might have happened if the agents had come from different model families. That question became [Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane). The [proposed study](EXPERIMENTAL-ROADMAP.md#discerning-the-transmundane) separates what participants bring to a group, what they develop together and what another model might learn from their work.
+
 [Research index](RESEARCH-INDEX.md) · [Research status](RESEARCH-STATUS.md)
