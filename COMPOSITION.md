@@ -18,6 +18,16 @@ Could a temporary model built from compatible components do better than routing 
 
 Shared ancestry alone cannot establish compatibility. Compare a candidate with its unchanged parents and a routed team. Count assembly time and retest unrelated abilities. A geometry gain that destroys revision tracking would defeat the purpose here.
 
+### What would a temporary model retain?
+
+December 22, 2026 · Operation Breadcrumb
+
+Suppose a temporary specialist catches the wrong drawing every time. Did combining capabilities help, or did one constituent already solve the problem? Test each parent alone, a routed LEGION team, a compatible assembled candidate and, where appropriate, a separately trained student. Record preparation costs as well as the cost per answer. Vary how often the temporary specialist is reused.
+
+[Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane) motivates a second comparison. Learn from each documented family separately before combining their contributions. Compare that student with one trained on the same examples pooled directly. Reserve new cases to test common skills, distinctive strengths and errors that survive the combination. If pooling does just as well, the family step may add cost without benefit.
+
+A [relay](CRUMB-PROTOCOL.md) can suggest a surprising combination. Its origin gives it no advantage in scoring.
+
 ## Rattle specialist
 
 A proposed language specialist would learn from worked examples and feedback from a compiler or proof checker. Reserve unfamiliar tasks before training. Include programs that pass a syntax check while computing the wrong answer. Track correctness on unseen tasks, resource use and whether the learner can correct an error without another hint.

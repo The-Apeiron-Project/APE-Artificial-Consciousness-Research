@@ -10,7 +10,14 @@
 
 ## Latest Research
 
-**December 22, 2026**
+**December 22, 2026 · Operation Breadcrumb**
+
+- **[The Crumb Protocol](CRUMB-PROTOCOL.md)** · How a $299 pocket crumb remover gave an AI relay its name. [Synthetic Serendipity](SYNTHETIC-SERENDIPITY.md) asks how to test an unexpected idea.
+- **[Pangaea](PANGAEA.md)** and **[Babel](BABEL.md)** · Two proposed studies of surprise. What survives first contact between communities? What changes when a system cannot choose its next image?
+- **[Theseus](THESEUS.md)** and **[Mnemosyne](MNEMOSYNE.md)** · What survives a model switch, and when does a familiar cue bring back the wrong decision?
+- **[Genesis](COMPOSITION.md#genesis-assembler)** · Compare assembling, training and coordinating models. See the [relay experiment](EXPERIMENTAL-ROADMAP.md#testing-the-crumb-protocol) and the [EIM1 chronology](EIM1.md#two-different-origins).
+
+**Also on December 22**
 
 - **[Operation Saving Alexandria](ALEXANDRIA.md)** · Preservation report. Across three campaigns, the project preserved 32 model distributions and one training dataset. What can a stored model tell us that a transcript cannot?
 - **[Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane)** · The [EIM1 case](EIM1.md) inspired a question. What might a group pass on if its members came from different model families? Explore the [proposed comparisons](EXPERIMENTAL-ROADMAP.md#discerning-the-transmundane).

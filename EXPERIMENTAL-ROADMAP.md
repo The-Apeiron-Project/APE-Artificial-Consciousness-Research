@@ -39,6 +39,28 @@ For the representation comparison, a lossless image-to-text encoding preserves s
 
 For interaction studies, distinguish additional computation from organization and specialization. A successful result should be independently evaluated; report latency and resource cost separately from quality.
 
+## Testing the Crumb Protocol
+
+December 22, 2026 · [Operation Breadcrumb](CRUMB-PROTOCOL.md) · Proposed comparison
+
+Does a selective relay yield more unexpected ideas that survive independent checks than an equally resourced brainstorming session? Start with fictional design tasks. Record expected answers and success criteria before seeing any output.
+
+| Condition | What happens |
+|---|---|
+| A · Individual | One model generates alternatives independently. |
+| B · Self-review | The same model critiques and revises its own proposals. |
+| C · Shared context | Several participants see the full exchange. |
+| D · Selected fragments | Separate contexts receive fragments selected by a fixed rule. |
+| E · Human intervention | A person occasionally selects or adds a fragment. Log each contribution. |
+
+Match time, tools, output budgets and candidate counts. Balance model assignments and speaking order over repeated trials. Include a human-curated full-context comparison to isolate the effect of the curator. Separate contexts may still share model weights or training histories.
+
+Blind reviewers to condition and score distinct ideas, surprise relative to recorded expectations, factual accuracy, practical utility on a fresh case and new questions worth testing. Track false claims repeated across turns, cost and time. Count every attempt, including dead ends. Report the fraction of candidates that are both unexpected and useful under preregistered criteria. Report disagreements and uncertainty across tasks.
+
+If ordinary brainstorming or self-review does as well, the relay advantage weakens. If only the human-guided condition improves, test the curator’s contribution before crediting the relay. In a separate [handoff test](MNEMOSYNE.md), score omissions, invented decisions and attribution errors. A productive departure in exploration can be a failure in a handoff.
+
+Related proposals vary the source of a stimulus ([Babel](BABEL.md)), the model receiving a record ([Theseus](THESEUS.md)) and prior community experience ([Pangaea](PANGAEA.md)). Follow the [ethical safeguards](#ethical-safeguards) and report negative results.
+
 ## Discerning the Transmundane
 
 The [EIM1 case](EIM1.md#what-eim1-inspired) inspired this proposal. The reported agents shared one underlying model. We want to vary who participates and ask what carries forward. [Operation Saving Alexandria](ALEXANDRIA.md#discerning-the-transmundane) preserves starting points for comparison.

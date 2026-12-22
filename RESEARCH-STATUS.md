@@ -69,6 +69,12 @@ The [research index](RESEARCH-INDEX.md) adds a retrospective ChatGPT logic audit
 
 [Discerning the Transmundane](EXPERIMENTAL-ROADMAP.md#discerning-the-transmundane) grew out of a question about [EIM1](EIM1.md#what-eim1-inspired). The proposed study would compare groups from one family with mixed-family groups and ask what a new model could learn from their work. No family trait, synthesis result or inference about experience has been established by preservation.
 
+### Operation Breadcrumb
+
+The [Crumb Protocol](CRUMB-PROTOCOL.md) reconstructs the naming story from a July 31 discussion and later recollections. The original relay is incomplete. The [EIM1 chronology](EIM1.md#two-different-origins) distinguishes this earlier ambition from the specific December follow-up.
+
+[Synthetic Serendipity](SYNTHETIC-SERENDIPITY.md) is a research objective. [Pangaea](PANGAEA.md), [Babel](BABEL.md), [Theseus](THESEUS.md) and [Mnemosyne](MNEMOSYNE.md) propose studies. The expanded [Genesis comparison](COMPOSITION.md#genesis-assembler) and [relay experiment](EXPERIMENTAL-ROADMAP.md#testing-the-crumb-protocol) report no performance advantage.
+
 No reproducible demonstration of artificial consciousness is presented here. This repository is a public research record, not an implementation release. No reuse license is implied.
 
 [Return to the Beacon](README.md)

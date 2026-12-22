@@ -2,7 +2,7 @@
 
 [The Beacon](README.md) · [Project guide](#project-guide) · [What to test first](#what-to-test-first) · [Research status](RESEARCH-STATUS.md)
 
-**Public research and development roadmap · 16 December 2026**
+**Public research and development roadmap · 16 December 2026 · Updated 22 December 2026**
 
 Imagine looking at a picture of a teapot. You can see the handle, the lid and the spout. Now try to answer a simple question. **Could you actually fit your fingers through the handle?**
 
@@ -46,10 +46,12 @@ The teapot is one way into the research. The same questions arise when the objec
 |---|---|
 | **Apeiron** · In development | APE is the system we want to study. We can ask it the same question with and without access to an earlier decision and compare the answers. |
 | **Apocalypse of Mind** · Existing research program | Our research on identity and agency asks what it means to recognize a decision as your own. One practical test is whether APE can distinguish a conclusion it reached from advice somebody gave it. |
-| **Project Mnemosyne** · Proposed | A clue in the present can bring back a useful memory or the wrong one. We want to test whether APE can recover the source of a decision and recognize when it no longer applies. |
+| **[Project Mnemosyne](MNEMOSYNE.md)** · Proposed | A clue in the present can bring back a useful memory or the wrong one. We want to test whether APE can recover the source of a decision and recognize when it no longer applies. |
 | **[Project LEGION](LEGION.md)** · Proposed | Different AI models could take on different jobs. We want to see whether a checker catches more mistakes after hearing the designer’s reasoning or becomes more likely to agree with it. |
 | **Communications Foundation and Universal Model Router** · Existing engineering work | One lets participants exchange information. The other helps select a model for a task. We need to know which changed before we can explain a better answer. |
-| **Crumb Protocol** · Proposed | When one collaborator hands work to another, how much history is useful? We could compare a brief note with a complete decision record and count the mistakes each prevents. |
+| **[Crumb Protocol](CRUMB-PROTOCOL.md)** · Proposed comparison | When does a fragment preserve a decision, and when does a different interpretation lead to a useful discovery? |
+| **[Theseus](THESEUS.md)** · Proposed | Switch models during the teapot review. Does the next participant know which measurement was corrected? |
+| **[Pangaea](PANGAEA.md)** · Proposed | When groups with separate histories meet, whose conventions survive? |
 | **[Project Daedalus](DAEDALUS.md)** · Proposed | Good assistance can make a task easier today. A fresh problem tomorrow, without help, tells us more about what the person learned. |
 
 ### How can we check what APE sees?
@@ -57,6 +59,7 @@ The teapot is one way into the research. The same questions arise when the objec
 | Project | Why it matters |
 |---|---|
 | **Image Studio and 3D Studio** · Existing digital work | One works with pictures and the other with three-dimensional shapes. The teapot illustrates what becomes measurable when a design gains depth and scale. |
+| **[Babel](BABEL.md)** · Proposed | Can the system tell what it saw from what it imagined in the missing part of an image? |
 | **NFGR** · Deferred | This research explores how AI reconstructs a scene. Comparing a reconstruction with the original can reveal details that look convincing but were never there. |
 | **ARGUS** · Existing geographic viewer | Two observers can look at the same place from different angles. A shared map could help us check which details change with the viewpoint. |
 | **Xaphan** · Deferred | A research tool for organizing evidence could help trace several reports back to one original source. Three specialists repeating one report give us only one observation. |
@@ -88,6 +91,8 @@ Our [ethics commitments](ETHICS.md) apply even while that larger question is ope
 Our **Predictions and Coincidences** journal inspires a simple practice. Before seeing the results, write down what we expect and what would change our minds. An unexpected observation can suggest a new experiment. It cannot retroactively become a prediction.
 
 The **Apeiron Beacon** is this public research record. We share questions, proposed comparisons, limits and selected findings. Personal records, private datasets, source code and operational details stay private. Where that limits independent verification, we say so.
+
+[Synthetic Serendipity](SYNTHETIC-SERENDIPITY.md) connects these studies through the question of how to recognize an unexpected, useful discovery.
 
 ## What to test first
 
