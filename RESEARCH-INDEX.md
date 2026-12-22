@@ -1,6 +1,6 @@
 # Research index
 
-December 21, 2026 · The Architect, with editorial assistance from ChatGPT
+December 22, 2026 · The Architect, with editorial assistance from ChatGPT
 
 The [roadmap](ROADMAP.md) follows one object through the program. This index starts with the kind of evidence you want to examine.
 
@@ -12,6 +12,7 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 | [Historical Foundations](HISTORICAL-FOUNDATIONS.md) | How much documentary evidence survived a comparison across fourteen questions |
 | [The Apeiron Teapot](APEIRON-TEAPOT.md) | Which claims a digital object can support and what a physical test would add |
 | [Engineering notes](ENGINEERING-NOTES.md) | Reconstruction, a failed prototype, resource measurements and communications checks |
+| [Operation Saving Alexandria](ALEXANDRIA.md) | Reported preservation totals across three campaigns, how distributions are counted and which checks require private evidence |
 
 ## External observations
 
@@ -19,6 +20,7 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 
 ## Proposals and open questions
 
+- [Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane) asks which behavioral traits survive changes within a model family and which recur across families.
 - [From hardware to a team](COMPOSITION.md) connects the Big Bang Protocol, LEGION, the Genesis Assembler and a Rattle specialist.
 - [Legion Games](LEGION-GAMES.md) proposes solo and team comparisons, including David vs. Goliath.
 - [Who can exercise a choice?](CHOICE.md) explores sovereignty, digital socialism and the ethics of assistance.

@@ -63,6 +63,12 @@ The [research index](RESEARCH-INDEX.md) adds a retrospective ChatGPT logic audit
 
 [The EIM1 comparison](EIM1.md) examines an external report. The proposed comparison of team behavior remains untested here.
 
+## December 22, 2026 update
+
+[Operation Saving Alexandria](ALEXANDRIA.md) reports three preservation campaigns covering 32 model distributions and one training dataset, with supporting material. The reported 819 files total 644.22 GiB. Independent backup verification remains open. The collection has archive-only status.
+
+[Discerning the Transmundane](EXPERIMENTAL-ROADMAP.md#discerning-the-transmundane) introduces a proposed comparison of behavior within and across model families. No family trait, synthesis result or inference about experience has been established by preservation.
+
 No reproducible demonstration of artificial consciousness is presented here. This repository is a public research record, not an implementation release. No reuse license is implied.
 
 [Return to the Beacon](README.md)
