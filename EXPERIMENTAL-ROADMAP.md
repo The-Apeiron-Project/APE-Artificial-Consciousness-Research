@@ -1,6 +1,6 @@
 # Experimental roadmap
 
-**Initial proposal — December 13, 2026. Expanded research directions — December 14, 2026. No results are reported.**
+**Initial proposal — December 13, 2026. Expanded research directions — December 14, 2026. Comparative model research added December 22, 2026. No results are reported.**
 
 [Emergence and meaning](EMERGENCE-AND-MEANING.md) · [Interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) · [Methodology](METHODOLOGY.md) · [Ethics](ETHICS.md)
 
@@ -38,6 +38,20 @@ These proposed comparisons connect the initial studies to the interaction-based 
 For the representation comparison, a lossless image-to-text encoding preserves source bytes when correctly decoded, but it does not necessarily preserve accessible information for a model that cannot interpret that encoding. A valid comparison should specify representation formats and decoding capabilities, verify equivalence where claimed, and avoid attributing a difference in input access to perception or consciousness. A second representation does not inherently add information.
 
 For interaction studies, distinguish additional computation from organization and specialization. A successful result should be independently evaluated; report latency and resource cost separately from quality.
+
+## Discerning the Transmundane
+
+[Operation Saving Alexandria](ALEXANDRIA.md#discerning-the-transmundane) motivates a question about continuity. If we know how several members of a model family behave, can we predict how another member will respond better than we could from its size, task and training stage alone?
+
+| Proposed comparison | What would weaken the interpretation? |
+|---|---|
+| **Within a family.** Ask whether related generations distinguish a correction backed by evidence from an unsupported objection. | The apparent pattern reverses under equivalent wording or fails to predict another family member’s behavior. |
+| **Across families.** Compare models with documented differences in lineage and similar capabilities. | Task specialization or shared training practices explain the resemblance as well as lineage does. |
+| **Across representations.** Compare publisher weights and a quantized derivative when their relationship is documented. | The behavior varies more with representation or runtime than with the proposed family distinction. |
+
+A shared label alone cannot establish common ancestry. Where training histories overlap or remain unknown, record that uncertainty before describing a pattern as independently developed. Treat behavior and internal representations as separate questions.
+
+Only if a trait proves repeatable would we ask whether it persists in a [team or assembled model](COMPOSITION.md). Compare any apparent benefit with a single model given equivalent resources. Record hardware constraints separately from task quality. A failure to find stable family traits would itself narrow the case for combining them.
 
 ## Example: one falsifiable functional prediction
 
