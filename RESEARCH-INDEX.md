@@ -14,6 +14,17 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 | [Engineering notes](ENGINEERING-NOTES.md) | Reconstruction, a failed prototype, resource measurements and communications checks |
 | [Operation Saving Alexandria](ALEXANDRIA.md) | Reported preservation totals across three campaigns, how distributions are counted and which checks require private evidence |
 
+## Operation Breadcrumb
+
+December 22, 2026 · Origin account and proposed research
+
+- **[The Crumb Protocol](CRUMB-PROTOCOL.md)** · How a $299 pocket crumb remover gave an AI relay its name. [Synthetic Serendipity](SYNTHETIC-SERENDIPITY.md) asks how to test an unexpected idea.
+- **[Pangaea](PANGAEA.md)** and **[Babel](BABEL.md)** · Two proposed studies of surprise. What survives first contact between communities? What changes when a system cannot choose its next image?
+- **[Theseus](THESEUS.md)** and **[Mnemosyne](MNEMOSYNE.md)** · What survives a model switch, and when does a familiar cue bring back the wrong decision?
+- **[Genesis](COMPOSITION.md#genesis-assembler)** · Compare assembling, training and coordinating models. See the [relay experiment](EXPERIMENTAL-ROADMAP.md#testing-the-crumb-protocol) and the [EIM1 chronology](EIM1.md#two-different-origins).
+
+The [public project guide](ROADMAP.md#project-guide) connects these proposals to earlier work. The [status log](RESEARCH-STATUS.md) separates the historical account from untested predictions.
+
 ## External observations
 
 - [When an AI team chooses a second project](EIM1.md) compares OpenAI’s preliminary EIM1 report with dated Beacon questions about creative autonomy and recursive creation.

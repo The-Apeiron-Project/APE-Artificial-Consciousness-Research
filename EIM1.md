@@ -26,4 +26,10 @@ The report leaves the influence of initial instructions unresolved. A shift in p
 
 **December 22, 2026 · Follow-up.** The Architect asked what might have happened if the agents had come from different model families. That question became [Discerning the Transmundane](ALEXANDRIA.md#discerning-the-transmundane). The [proposed study](EXPERIMENTAL-ROADMAP.md#discerning-the-transmundane) separates what participants bring to a group, what they develop together and what another model might learn from their work.
 
+## Two different origins
+
+The [Crumb account](CRUMB-PROTOCOL.md#what-survives-of-the-exchange) traces the ambition for synthetic serendipity to a discussion on July 31, 2026. The public Beacon documents linked above independently date broader questions about creativity to December 11–15. The July account is retrospective and carries a different evidentiary weight.
+
+The December 17–19 EIM1 incident and its December 20 disclosure prompted the later question about varying model families. [Pangaea](PANGAEA.md) adds a comparison of communities with different histories. The earlier relay neither predicted the incident nor independently replicated it.
+
 [Research index](RESEARCH-INDEX.md) · [Research status](RESEARCH-STATUS.md)
