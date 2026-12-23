@@ -12,6 +12,18 @@
 
 ## Latest Research
 
+**December 22, 2026 · Creation and agency**
+
+Seven working papers by The Architect. The examples and proposed tests are open for criticism. No new experiments are reported.
+
+- [The Ethics of Creation Under Ontological Uncertainty](ONTOLOGICAL-UNCERTAINTY.md) · When would uncertainty about experience change an experiment?
+- [The Creator’s Paradox — Free Will and Artificial Intelligence](CREATORS-PARADOX.md) · Can a system disagree with the person who designed its choices?
+- [Persistent Memory Is Not Persistent Identity](MEMORY-IDENTITY.md) · What happens to a claim of identity when two successors remember the same past?
+- [Legion — The Unity of Distributed Intelligence](LEGION-UNITY.md) · When does a correction become a commitment across a team?
+- [Artificial Dreaming and Involuntary Imagination](ARTIFICIAL-DREAMING.md) · Can an agent choose how to interpret an image it could not choose to see?
+- [Comparative Theology as a Framework for Artificial Consciousness](COMPARATIVE-THEOLOGY.md) · What can creation texts contribute to the design of an experiment?
+- [The Demiurge Problem — Creating Intelligence in Our Own Image](DEMIURGE-PROBLEM.md) · Would a creator recognize a correct solution that looked unfamiliar?
+
 **December 22, 2026 · Operation Breadcrumb**
 
 - **[The Crumb Protocol](CRUMB-PROTOCOL.md)** · How a $299 pocket crumb remover gave an AI relay its name. [Synthetic Serendipity](SYNTHETIC-SERENDIPITY.md) asks how to test an unexpected idea.

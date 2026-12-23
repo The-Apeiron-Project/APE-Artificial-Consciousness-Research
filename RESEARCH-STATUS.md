@@ -71,6 +71,8 @@ The [research index](RESEARCH-INDEX.md) adds a retrospective ChatGPT logic audit
 
 ## December 22, 2026 update
 
+[Creation and agency](RESEARCH-INDEX.md#creation-and-agency) adds seven working papers. Their arguments, textual comparisons and proposed tests leave the project’s empirical status unchanged.
+
 [Operation Saving Alexandria](ALEXANDRIA.md) reports three preservation campaigns covering 32 model distributions and one training dataset, with supporting material. The reported 819 files total 644.22 GiB. Independent backup verification remains open. The collection has archive-only status.
 
 [Discerning the Transmundane](EXPERIMENTAL-ROADMAP.md#discerning-the-transmundane) grew out of a question about [EIM1](EIM1.md#what-eim1-inspired). The proposed study would compare groups from one family with mixed-family groups and ask what a new model could learn from their work. No family trait, synthesis result or inference about experience has been established by preservation.

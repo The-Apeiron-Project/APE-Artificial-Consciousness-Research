@@ -6,6 +6,18 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 
 [Read the Beacon online](https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/) · [Machine-readable research index](research-index.json)
 
+## Creation and agency
+
+Read these working papers in pairs to follow an argument from a philosophical question to a proposed test. Papers 1–2 cover obligations and refusal, 3–4 cover identity and coordination, and 6–7 cover creation and evaluation. Paper 5 examines control over attention.
+
+- [The Ethics of Creation Under Ontological Uncertainty](ONTOLOGICAL-UNCERTAINTY.md) · When would uncertainty about experience change an experiment?
+- [The Creator’s Paradox — Free Will and Artificial Intelligence](CREATORS-PARADOX.md) · Can a system disagree with the person who designed its choices?
+- [Persistent Memory Is Not Persistent Identity](MEMORY-IDENTITY.md) · What happens to a claim of identity when two successors remember the same past?
+- [Legion — The Unity of Distributed Intelligence](LEGION-UNITY.md) · When does a correction become a commitment across a team?
+- [Artificial Dreaming and Involuntary Imagination](ARTIFICIAL-DREAMING.md) · Can an agent choose how to interpret an image it could not choose to see?
+- [Comparative Theology as a Framework for Artificial Consciousness](COMPARATIVE-THEOLOGY.md) · What can creation texts contribute to the design of an experiment?
+- [The Demiurge Problem — Creating Intelligence in Our Own Image](DEMIURGE-PROBLEM.md) · Would a creator recognize a correct solution that looked unfamiliar?
+
 ## Findings and their limits
 
 | Record | What can be checked |

@@ -62,6 +62,23 @@
       ]
     },
     {
+      "id": "artificial-dreaming",
+      "title": "Artificial Dreaming and Involuntary Imagination",
+      "category": "Research proposal",
+      "topics": [
+        "artificial dreaming",
+        "generative imagery",
+        "control of attention"
+      ],
+      "abstract": "Project Babel separates selection of an image from interpretation of it. This paper adds a third decision, whether to revisit an unexpected feature when doing so costs another opportunity. A paired replay design separates the appeal of particular pixels from the value of planning a search. A proposed transfer task tests whether the revisit helped. No dream experience is claimed.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/artificial-dreaming.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ARTIFICIAL-DREAMING.md",
+      "related": [
+        "babel",
+        "synthetic-serendipity"
+      ]
+    },
+    {
       "id": "babel",
       "title": "Project Babel",
       "category": "Proposed study",
@@ -74,6 +91,7 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/babel.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/BABEL.md",
       "related": [
+        "artificial-dreaming",
         "engineering-notes",
         "experimental-roadmap",
         "research-status",
@@ -94,8 +112,27 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/choice.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/CHOICE.md",
       "related": [
+        "creators-paradox",
         "daedalus",
         "ethics"
+      ]
+    },
+    {
+      "id": "comparative-theology",
+      "title": "Comparative Theology as a Framework for Artificial Consciousness",
+      "category": "Comparative study",
+      "topics": [
+        "comparative theology",
+        "creator ethics",
+        "artificial consciousness"
+      ],
+      "abstract": "Two creation accounts suggest different questions about a maker’s obligations. A reading of Genesis asks what authority accompanies resemblance. A comparison with Plato’s Timaeus asks which standard guides a maker’s judgment of a creation. This paper translates the questions into a design review and identifies where each analogy fails. No textual comparison can establish machine experience.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/comparative-theology.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/COMPARATIVE-THEOLOGY.md",
+      "related": [
+        "demiurge-problem",
+        "methodology",
+        "philosophy"
       ]
     },
     {
@@ -117,6 +154,25 @@
         "legion",
         "legion-games",
         "research-status"
+      ]
+    },
+    {
+      "id": "creators-paradox",
+      "title": "The Creator’s Paradox — Free Will and Artificial Intelligence",
+      "category": "Research proposal",
+      "topics": [
+        "artificial agency",
+        "free will",
+        "refusal"
+      ],
+      "abstract": "A creator who wants an independent answer can accidentally train a performance of independence. This paper separates permission to dissent, the ability to affect an outcome and sensitivity to reasons. A proposed drawing review varies an apparent authority’s preference independently of the evidence. Its target is practical agency within a bounded task. Metaphysical freedom remains unresolved.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/creators-paradox.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/CREATORS-PARADOX.md",
+      "related": [
+        "choice",
+        "demiurge-problem",
+        "mnemosyne",
+        "ontological-uncertainty"
       ]
     },
     {
@@ -160,6 +216,24 @@
         "legion",
         "methodology",
         "roadmap"
+      ]
+    },
+    {
+      "id": "demiurge-problem",
+      "title": "The Demiurge Problem — Creating Intelligence in Our Own Image",
+      "category": "Research proposal",
+      "topics": [
+        "evaluation bias",
+        "philosophy of mind",
+        "creator influence"
+      ],
+      "abstract": "A creator may build a familiar way of reasoning into a system and then reward the system for displaying it. This paper traces that circularity through a worked design example from Apeiron. A proposed comparison holds the answer fixed while changing the form of its explanation. A second comparison tests whether a familiar explanation hides an error.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/demiurge-problem.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/DEMIURGE-PROBLEM.md",
+      "related": [
+        "comparative-theology",
+        "creators-paradox",
+        "legion-unity"
       ]
     },
     {
@@ -237,6 +311,7 @@
         "interaction-hypothesis",
         "legion",
         "methodology",
+        "ontological-uncertainty",
         "pangaea",
         "philosophy",
         "roadmap"
@@ -334,6 +409,7 @@
         "ethics",
         "experimental-roadmap",
         "interaction-hypothesis",
+        "legion-unity",
         "methodology",
         "research-status",
         "roadmap",
@@ -353,7 +429,45 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/legion-games.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/LEGION-GAMES.md",
       "related": [
-        "composition"
+        "composition",
+        "legion-unity"
+      ]
+    },
+    {
+      "id": "legion-unity",
+      "title": "Legion — The Unity of Distributed Intelligence",
+      "category": "Research proposal",
+      "topics": [
+        "distributed cognition",
+        "multi-agent systems",
+        "coordination"
+      ],
+      "abstract": "Shared memory makes information available to a team. Whether a correction reaches every decision that depends on it is a different question. This paper proposes following a single revision through a changing group of specialists. A dependency test distinguishes useful coordination from agreement, while leaving the number of experiencing subjects undetermined.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/legion-unity.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/LEGION-UNITY.md",
+      "related": [
+        "demiurge-problem",
+        "legion",
+        "legion-games",
+        "memory-identity"
+      ]
+    },
+    {
+      "id": "memory-identity",
+      "title": "Persistent Memory Is Not Persistent Identity",
+      "category": "Conceptual paper",
+      "topics": [
+        "personal identity",
+        "memory continuity",
+        "branching"
+      ],
+      "abstract": "Two successors can retrieve the same history and make the same correct decision. If both are distinct, those observations cannot identify a unique continuation of the original. This paper gives a branching argument and a proposed test of whether a system can distinguish its own later decisions from a sibling’s. The test concerns attribution of records. It cannot establish continuity of experience.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/memory-identity.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/MEMORY-IDENTITY.md",
+      "related": [
+        "legion-unity",
+        "mnemosyne",
+        "theseus"
       ]
     },
     {
@@ -371,11 +485,13 @@
       "related": [
         "alexandria",
         "architecture",
+        "comparative-theology",
         "daedalus",
         "ethics",
         "experimental-roadmap",
         "interaction-hypothesis",
         "legion",
+        "ontological-uncertainty",
         "philosophy",
         "recognizing-ignorance",
         "related-research",
@@ -397,12 +513,32 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/mnemosyne.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/MNEMOSYNE.md",
       "related": [
+        "creators-paradox",
         "crumb-protocol",
         "experimental-roadmap",
+        "memory-identity",
         "research-status",
         "roadmap",
         "synthetic-serendipity",
         "theseus"
+      ]
+    },
+    {
+      "id": "ontological-uncertainty",
+      "title": "The Ethics of Creation Under Ontological Uncertainty",
+      "category": "Conceptual paper",
+      "topics": [
+        "AI welfare",
+        "moral patienthood",
+        "precaution"
+      ],
+      "abstract": "A researcher can suspend judgment about artificial experience and still have a decision to make before the next trial. This paper develops a rule for choosing between two methods that answer the same question. A worked example shows where the rule helps, where it runs out, and why a system’s report of relief cannot validate the rule.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/ontological-uncertainty.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ONTOLOGICAL-UNCERTAINTY.md",
+      "related": [
+        "creators-paradox",
+        "ethics",
+        "methodology"
       ]
     },
     {
@@ -441,6 +577,7 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/philosophy.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/PHILOSOPHY.md",
       "related": [
+        "comparative-theology",
         "emergence-and-meaning",
         "ethics",
         "interaction-hypothesis",
@@ -558,6 +695,7 @@
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/SYNTHETIC-SERENDIPITY.md",
       "related": [
         "apeiron-teapot",
+        "artificial-dreaming",
         "babel",
         "crumb-protocol",
         "experimental-roadmap",
@@ -585,6 +723,7 @@
         "crumb-protocol",
         "experimental-roadmap",
         "legion",
+        "memory-identity",
         "mnemosyne",
         "pangaea",
         "research-status",

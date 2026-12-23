@@ -21,6 +21,14 @@
       "system identity"
     ]
   ],
+  "ARTIFICIAL-DREAMING": [
+    "Research proposal",
+    [
+      "artificial dreaming",
+      "generative imagery",
+      "control of attention"
+    ]
+  ],
   "BABEL": [
     "Proposed study",
     [
@@ -37,12 +45,28 @@
       "access"
     ]
   ],
+  "COMPARATIVE-THEOLOGY": [
+    "Comparative study",
+    [
+      "comparative theology",
+      "creator ethics",
+      "artificial consciousness"
+    ]
+  ],
   "COMPOSITION": [
     "Architecture proposal",
     [
       "hardware adaptation",
       "model composition",
       "specialist systems"
+    ]
+  ],
+  "CREATORS-PARADOX": [
+    "Research proposal",
+    [
+      "artificial agency",
+      "free will",
+      "refusal"
     ]
   ],
   "CRUMB-PROTOCOL": [
@@ -59,6 +83,14 @@
       "human-AI collaboration",
       "skill transfer",
       "dependence"
+    ]
+  ],
+  "DEMIURGE-PROBLEM": [
+    "Research proposal",
+    [
+      "evaluation bias",
+      "philosophy of mind",
+      "creator influence"
     ]
   ],
   "EIM1": [
@@ -117,6 +149,14 @@
       "causal inference"
     ]
   ],
+  "LEGION": [
+    "Architecture proposal",
+    [
+      "specialist models",
+      "coordination",
+      "cognitive architecture"
+    ]
+  ],
   "LEGION-GAMES": [
     "Benchmark proposal",
     [
@@ -125,12 +165,20 @@
       "multi-agent collaboration"
     ]
   ],
-  "LEGION": [
-    "Architecture proposal",
+  "LEGION-UNITY": [
+    "Research proposal",
     [
-      "specialist models",
-      "coordination",
-      "cognitive architecture"
+      "distributed cognition",
+      "multi-agent systems",
+      "coordination"
+    ]
+  ],
+  "MEMORY-IDENTITY": [
+    "Conceptual paper",
+    [
+      "personal identity",
+      "memory continuity",
+      "branching"
     ]
   ],
   "METHODOLOGY": [
@@ -147,6 +195,14 @@
       "AI memory",
       "retrieval",
       "source attribution"
+    ]
+  ],
+  "ONTOLOGICAL-UNCERTAINTY": [
+    "Conceptual paper",
+    [
+      "AI welfare",
+      "moral patienthood",
+      "precaution"
     ]
   ],
   "PANGAEA": [
