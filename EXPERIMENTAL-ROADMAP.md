@@ -4,6 +4,10 @@
 
 [Emergence and meaning](EMERGENCE-AND-MEANING.md) · [Interaction-based hypothesis](INTERACTION-HYPOTHESIS.md) · [Methodology](METHODOLOGY.md) · [Ethics](ETHICS.md)
 
+## Abstract
+
+The roadmap turns questions about interaction, creativity and model families into proposed comparisons. One example holds evidence and compute roughly constant while varying whether specialists can correct one another. The plan specifies controls, outcomes, ethical limits and observations that would weaken the hypotheses before trials begin.
+
 ## Research objective
 
 Apeiron (APE or Ape) is the project's artificial intelligence system under development. This roadmap describes proposed studies relevant to Ape and potential comparison systems. It does not report established properties of Ape or require the experiments to depend on one particular implementation.

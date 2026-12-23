@@ -4,6 +4,12 @@
 
 December 22, 2026 · Proposed study · The Architect, with editorial assistance from ChatGPT
 
+## Abstract
+
+A system can remember two dimensions and still apply the obsolete one. Project Mnemosyne proposes varying access to transcripts, summaries and indirect cues while keeping the decision fixed. Scoring retrieval, source attribution, confidence and use of the current revision separately could reveal where a memory error began.
+
+## Two drawings
+
 The [teapot example](ROADMAP.md) gives us two drawings. One specifies a 20 mm gap. The newer one requires 30 mm. A system that remembers both numbers can still choose the wrong one.
 
 ## A useful cue and a misleading one

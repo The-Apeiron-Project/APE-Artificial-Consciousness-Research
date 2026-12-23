@@ -2,6 +2,12 @@
 
 Initial public disclosure: December 10, 2026.
 
+## Abstract
+
+This dated record traces how the Beacon’s questions, proposed studies and reported observations developed. It helps readers distinguish what the project had publicly proposed at a given point from later interpretations and from capabilities that still require testing.
+
+## Scope of the record
+
 Apeiron (APE or Ape) is the artificial intelligence system under development by The Apeiron Project. This status record concerns the publicly disclosed research program and does not constitute a complete assessment of the system's implementation or capabilities. The existence and name of the system are distinct from a demonstration of artificial consciousness.
 
 | Area | Status |

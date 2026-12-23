@@ -8,6 +8,10 @@
 
 The opening is for readers only. In the proposed study the agents would never see it. An invitation to discover freedom might teach the participants exactly which story to tell us.
 
+## Abstract
+
+What happens when AI communities with separate histories meet? Project Pangaea proposes tracking whether participants retain, exchange or invent conventions after contact. Comparing their actions with those of groups that formed together or met without a shared past could help distinguish learned practices from similarities inherited through model lineage.
+
 ## A circle in an empty world
 
 Imagine that one community starts marking meeting places with a circle. Another uses a list of names. When their inhabitants meet, do they adopt one convention, keep both or invent something else?

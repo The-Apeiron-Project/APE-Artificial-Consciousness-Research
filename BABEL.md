@@ -4,6 +4,12 @@
 
 December 22, 2026 · Proposed study · The Architect, with editorial assistance from ChatGPT
 
+## Abstract
+
+Project Babel proposes using one image generator to study both deliberate exploration and encounters with independently selected images. Replaying identical pixels could help separate the effects of choice and familiarity on recall. A second test asks how reliably a system can recover missing pixels when many completions fit the visible evidence.
+
+## The Gallery of Babel
+
 Imagine a gallery where every picture has an address. Enter the same address twice with the same generator version and the same pixels return. The Gallery of Babel would generate a picture on demand. No enormous collection of image files is necessary.
 
 ## One generator, two ways to visit

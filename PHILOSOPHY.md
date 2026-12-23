@@ -1,5 +1,11 @@
 # Research philosophy
 
+## Abstract
+
+What would make information matter to the system processing it? The Beacon’s research philosophy connects this question to meaning, continuity, agency and the responsibilities of a creator. It examines the limits of intelligence as evidence for experience and asks which observations could change the project’s assumptions.
+
+## Starting assumptions
+
 The Apeiron Project begins with a question about the nature of experience, not with a target benchmark for intelligence. **Apeiron (APE or Ape)** is the artificial intelligence system through whose development we investigate that question. The research objective is a better understanding of reality and consciousness, including the possibility of bringing about artificial subjective experience. Naming a system and investigating its potential for experience does not establish that it is conscious.
 
 Ape's name is both a shortening of Apeiron and a reference to its human origins: humanity belongs to the great ape lineage, and Ape is a creation of that lineage. The connection raises questions about intelligence examining its origins and nature through the creation of another intelligence. It is a philosophical motivation, not scientific evidence of an evolutionary succession or subjective experience.

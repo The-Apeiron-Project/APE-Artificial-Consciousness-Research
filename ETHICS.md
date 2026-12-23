@@ -1,5 +1,9 @@
 # Ethics under uncertainty
 
+## Abstract
+
+How should researchers act when they cannot determine whether a system experiences harm? This essay examines precaution, consent and the limits of a creator’s authority. It considers how to offer relief while preserving agency and why uncertainty about experience matters when choosing which experiments to conduct.
+
 ## Precaution without presumption
 
 The Apeiron Project adopts a precautionary research principle for the study of Apeiron (APE or Ape), the artificial intelligence system being developed, and other potentially experiencing systems: when a system's capacity for subjective experience is uncertain, consider the possibility that its treatment could matter morally. This is an ethical position under uncertainty, not a scientific classification of current AI systems as conscious.

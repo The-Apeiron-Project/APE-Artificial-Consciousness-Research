@@ -4,6 +4,10 @@ December 12, 2026 · Retrospective logic audit · The Architect’s research pro
 
 **ChatGPT’s twelve recorded answers agreed with the logical possibilities in all twelve cases.** The exercise came from a sequence of 21 facilitated inquiries into self-knowledge and agency. ChatGPT supplied the answers. Apeiron did not take this test.
 
+## Abstract
+
+A retrospective audit compared twelve recorded ChatGPT answers with all possible assignments of four binary variables. All twelve matched the logical possibilities, including cases with missing information and cases with inconsistent premises. The small private set and uncertain selection procedure limit what the result says about general reasoning ability.
+
 ## When should a system decline to answer?
 
 Suppose two switches can each be on or off. Exactly one is on. Is the first switch on? Either answer fits. Now add a requirement that both switches are off. There is no arrangement left. Asking which switch is on would conceal a problem with the premises.
@@ -26,3 +30,6 @@ The check establishes answer correctness on a small recorded set. The original s
 A follow-up could publish fresh questions and a scoring rule before collecting responses. Include pairs where one added condition changes an uncertain answer into a contradiction. Report errors by category so that a habit of declining every difficult question is visible.
 
 [Research index](RESEARCH-INDEX.md)
+
+
+[See how the Beacon evaluates evidence](METHODOLOGY.md)

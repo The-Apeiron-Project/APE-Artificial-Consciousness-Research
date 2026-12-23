@@ -18,4 +18,12 @@ Every new publication or substantive research update belongs on the [Beacon home
 
 Routine formatting and repository maintenance need no news entry.
 
+## Publishing the website and catalog
+
+For each research document, include a plain-text **Abstract** under a level-two heading. End it with the next level-two heading. Identify what was observed, what remains hypothetical and the limits of the evidence. Keep the opening of a work intact when it carries meaning. Add the filename stem, category and topics to `topics.json`. Use uppercase filenames with hyphens. The homepage, contribution guide and navigation index have short descriptions in `build.py` instead.
+
+Run `python3 build.py` from a clean checkout with Python 3.10+ and Pandoc 3 (tested with 3.1.11.1). Review the generated [JSON catalog](research-index.json) and commit it alongside the Markdown. Its version 1 records use lowercase filename stems as IDs. The `related` list contains IDs connected by a link in either direction. Categories describe the type of work, without implying independent verification. Page metadata uses the same abstracts.
+
+Preview `_site/` locally, check the homepage, article links and JSON, and review the publication diff. The site uses a separate `gh-pages` branch. After source changes merge, a maintainer publishes only the freshly built contents of `_site/` at that branch’s root, including `.nojekyll`. Preserve branch history and check the deployed site, sitemap and JSON. Updating Markdown on main alone does not publish the website.
+
 [Return to the Beacon](README.md)

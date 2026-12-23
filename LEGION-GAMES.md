@@ -4,6 +4,10 @@ December 19, 2026 · Proposed competition by The Architect
 
 **David vs. Goliath** asks whether several smaller specialists can solve a problem more reliably than one large model under the same resource ceiling.
 
+## Abstract
+
+Legion Games proposes comparing a large model with smaller specialists working alone, voting independently or reviewing each other’s answers. A drawing with conflicting revisions tests whether participants can identify the governing evidence and acknowledge uncertainty. Shared time and hardware limits help reveal the cost of collaboration.
+
 ## A first match
 
 Give both entrants a drawing, an obsolete revision and a correction. Ask which dimension governs, what evidence supports the choice and whether any conflict remains. Include cases where the newest document deliberately leaves the answer open. Keep the answer key hidden until submissions are locked.

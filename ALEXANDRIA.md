@@ -4,6 +4,12 @@
 
 December 22, 2026 · The Architect, with editorial assistance from ChatGPT
 
+## Abstract
+
+What can researchers still test after a model disappears from circulation? Operation Saving Alexandria reports preserving 32 model distributions and one training dataset across three campaigns. The report explains what file verification establishes, what remains private and how the collection could support Discerning the Transmundane, a proposed comparison of traits shared within and across model families.
+
+## What a transcript leaves out
+
 When a new model replaces an older one, what questions do we lose the chance to ask?
 
 A transcript preserves one answer. It cannot tell us how the earlier model would respond if we changed a single word, supplied better evidence or asked it to reconsider. To run that comparison later, we need access to the earlier model and a record of the conditions under which it ran.

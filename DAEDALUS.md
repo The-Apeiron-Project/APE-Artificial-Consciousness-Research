@@ -2,6 +2,12 @@
 
 **December 15, 2026 · Proposed study · No experimental results**
 
+## Abstract
+
+Does working with an AI assistant leave a person better able to solve the next problem alone? Project Daedalus proposes withdrawing assistance, changing a key assumption and measuring recovery on unfamiliar tasks. Comparing access to earlier advice with independent performance could distinguish durable learning from reliance on a collaborator.
+
+## When the assistant leaves
+
 A programmer and a coding assistant fix a bug together. A week later the assistant is unavailable, the code has changed, and a similar bug appears. Can the programmer recognize it? Could a different assistant pick up the investigation and explain why the first fix might now be wrong?
 
 Those questions motivate Daedalus, a proposed coding specialist within [Project LEGION](LEGION.md).

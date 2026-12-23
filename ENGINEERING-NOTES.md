@@ -2,6 +2,12 @@
 
 December 19, 2026 · Project reports collected by The Architect
 
+## Abstract
+
+A failed reconstruction prototype, memory measurements and communication checks illustrate how easily a successful metric can obscure an unresolved question. These project reports distinguish consistency from accuracy and available capacity from speed. They identify missing records and comparisons needed for independent reproduction.
+
+## Scope of the reports
+
 These observations come from separate development efforts. The public summaries lack the complete fixtures, run logs and environments needed for independent reproduction.
 
 ## NFGR and the problem of a convincing reconstruction

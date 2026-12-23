@@ -1,5 +1,11 @@
 # Research methodology
 
+## Abstract
+
+How can a claim about artificial consciousness lead to a test whose outcome could change our minds? This guide separates philosophical claims, predictions and observations. It outlines comparison groups, alternative explanations, treatment of self-reports and the evidence readers need to challenge an interpretation.
+
+## Scope
+
 The Apeiron Project's artificial consciousness research program combines conceptual analysis, computational experiments, ethical inquiry and comparison with independent work. Apeiron (APE or Ape), the artificial intelligence system being developed, is a central subject of this inquiry; the methods may also be applied to other systems and independent comparisons. The goal is to make its assumptions and claims open to examination without requiring access to a particular private implementation.
 
 This document describes a proposed scientific standard, not completed experiments or instructions for operating a deployed system.
