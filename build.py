@@ -108,7 +108,7 @@ def render(name):
 <a href="research-index.json">JSON</a><a href="{REPO}">GitHub ↗</a></nav></header>
 <main id="main">{kicker}{body}</main>
 <footer><span>The Architect · The Apeiron Project</span>
-<a href="{source(name)}">View source ↗</a><a href="contributing.html">Contribute</a></footer>
+<a href="{source(name)}">View source ↗</a><a href="contributing.html">Contribute</a><a href="index.html#contact-us">Contact us</a></footer>
 </body></html>
 '''
 
@@ -117,7 +117,7 @@ pages = {filename(n): render(n) for n in docs}
 for name, page in pages.items():
     for href in re.findall(r'href="([^"]+)"', page):
         link = urlsplit(href)
-        if link.scheme == "https":
+        if link.scheme == "https" or href == "mailto:apeironproject2026@gmail.com":
             continue
         target = link.path or name
         if target in ("research-index.json", "beacon.css"):
