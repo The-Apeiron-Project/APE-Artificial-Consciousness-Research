@@ -136,6 +136,10 @@ Research areas include machine and phenomenal consciousness, artificial sentienc
 
 ## A beacon for fellow researchers
 
+### Contact us
+
+Email **The Architect** at [apeironproject2026@gmail.com](mailto:apeironproject2026@gmail.com) for research questions, corrections or collaboration. If you’re writing about a paper, include its title or link so we can follow the argument. Please leave out confidential material.
+
 Are you investigating artificial consciousness, a competing theory of mind, cognitive architectures, artificial life, or the ethics of potentially experiencing systems?
 
 We welcome good-faith contact, including disagreement. You do not need a working system or private implementation details to participate. Useful contributions include reproducible methods, literature references, formal criticism, independent comparisons, negative findings and alternate hypotheses.
