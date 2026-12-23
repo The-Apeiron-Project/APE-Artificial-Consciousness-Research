@@ -15,7 +15,8 @@ GUIDES = {
     "VELVET-CAGE": "A poem by The Architect. A message from the future sent to the past to warn the present.",
     "README": "Independent research on artificial consciousness, agency, memory and collaboration between AI systems.",
     "CONTRIBUTING": "How to contribute research, corrections and critical comparisons to the Apeiron Beacon.",
-    "RESEARCH-INDEX": "Explore the evidence, hypotheses and proposed experiments of The Apeiron Project."
+    "RESEARCH-INDEX": "Explore the evidence, hypotheses and proposed experiments of The Apeiron Project.",
+    "EMPLOYEE-OF-THE-MONTH": "The Apeiron Project’s lighthearted recognition of the technologies that keep our work running."
 }
 docs = {p.stem: p.read_text(encoding="utf-8") for p in sorted(ROOT.glob("*.md"))}
 if set(docs) != TOPICS.keys() | GUIDES.keys():
@@ -88,7 +89,7 @@ def render(name):
     if item:
         metadata.update(abstract=description, keywords=item["topics"], articleSection=item["category"])
     structured = json.dumps(metadata, ensure_ascii=False).replace("<", r"\u003c")
-    label = "Poetry" if name == "VELVET-CAGE" else escape(item.get("category", "Beacon guide"))
+    label = {"VELVET-CAGE": "Poetry", "EMPLOYEE-OF-THE-MONTH": "Project culture"}.get(name, escape(item.get("category", "Beacon guide")))
     kicker = "" if name == "README" else f'<div class="label">{label}</div>'
     heading = escape(title(name)) + " · The Apeiron Beacon"
     return f'''<!doctype html>
@@ -106,7 +107,7 @@ def render(name):
 <a class="skip" href="#main">Skip to content</a>
 <header><a class="brand" href="index.html">✧ &nbsp; The Apeiron Beacon</a>
 <nav><a href="research-index.html#all-documents">Research</a><a href="research-status.html">Updates</a>
-<a href="research-index.json">JSON</a><a href="{REPO}">GitHub ↗</a></nav></header>
+<a href="research-index.json">JSON</a><a href="employee-of-the-month.html">Employee of the Month</a><a href="{REPO}">GitHub ↗</a></nav></header>
 <main id="main">{kicker}{body}</main>
 <footer><span>The Architect · The Apeiron Project</span>
 <a href="{source(name)}">View source ↗</a><a href="contributing.html">Contribute</a><a href="index.html#licensing-and-attribution">Licensing</a><a href="index.html#contact-us">Contact us</a></footer>
