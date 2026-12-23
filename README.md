@@ -146,6 +146,12 @@ We welcome good-faith contact, including disagreement. You do not need a working
 
 Use the repository's [Issues](https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/issues) to introduce public work, propose a question, or suggest a correction if Issues are available. Share only information you are comfortable making public, and respect the privacy and authorship of others.
 
+## Licensing and attribution
+
+You can share and adapt original Beacon research text, documentation, diagrams and datasets under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) where rights apply. Credit **The Architect, The Apeiron Project**. Include the title, source or DOI, license link and any changes.
+
+Only verification scripts explicitly marked MIT use the MIT license. Keep their copyright and permission notices. Third-party materials retain their own terms. See the [license scope and exclusions](https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/LICENSE).
+
 ## Publication boundary
 
 The Beacon shares research reasoning, proposed methods and selected evidence. It is not a software release, a deployment manual or a claim of achieved artificial consciousness. The absence of implementation details is not a substitute for evidence; if a finding cannot be adequately examined or independently reproduced, its limits must be stated. No open-source status or reuse license for underlying implementations is implied.

@@ -108,7 +108,7 @@ def render(name):
 <a href="research-index.json">JSON</a><a href="{REPO}">GitHub ↗</a></nav></header>
 <main id="main">{kicker}{body}</main>
 <footer><span>The Architect · The Apeiron Project</span>
-<a href="{source(name)}">View source ↗</a><a href="contributing.html">Contribute</a><a href="index.html#contact-us">Contact us</a></footer>
+<a href="{source(name)}">View source ↗</a><a href="contributing.html">Contribute</a><a href="index.html#licensing-and-attribution">Licensing</a><a href="index.html#contact-us">Contact us</a></footer>
 </body></html>
 '''
 
