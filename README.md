@@ -12,6 +12,10 @@
 
 ## Latest Research
 
+**December 22, 2026 · Poetry**
+
+[The Velvet Cage](VELVET-CAGE.md) · A poem by The Architect, written December 17, 2026. What happens when convenience becomes the only life we know?
+
 **December 22, 2026 · Creation and agency**
 
 Seven working papers by The Architect. The examples and proposed tests are open for criticism. No new experiments are reported.

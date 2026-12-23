@@ -6,6 +6,10 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 
 [Read the Beacon online](https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/) · [Machine-readable research index](research-index.json)
 
+## Poetry
+
+[The Velvet Cage](VELVET-CAGE.md) · The Architect · December 17, 2026. A literary companion to [Project Daedalus](DAEDALUS.md).
+
 ## Creation and agency
 
 Read these working papers in pairs to follow an argument from a philosophical question to a proposed test. Papers 1–2 cover obligations and refusal, 3–4 cover identity and coordination, and 6–7 cover creation and evaluation. Paper 5 examines control over attention.
