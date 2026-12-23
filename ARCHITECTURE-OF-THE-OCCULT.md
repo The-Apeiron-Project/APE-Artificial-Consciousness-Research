@@ -33,13 +33,11 @@ A common architecture runs through these ideas: a person expresses an intention,
 | **Technological chaos magic.** Software transforms intention into an external effect through an intermediary. | Chaos magic and experimental symbolic practice. Computation supplies a verifiable mechanism for the software. [1–2] |
 | **Technological divination.** Technology could expose otherwise inaccessible patterns and information through sensors, search, statistics and forecasting. | Divination, oracles and scrying. Inference is not clairvoyance; predictions can fail. [3–4] |
 | **Technological lichdom.** Preserve a cognitive approximation past a person's biological death without assuming that subjective experience survives. | Funerary preservation of memory and identity; the soul-vessel image of modern fantasy lichdom. An archive is not the person. [5] |
-| **Mordax.** A designed artificial character would grow in visibility as a user voluntarily sought it, from a brief encounter to deeper lore and eventually physical merchandise. | Evocation and manifestation through attention; the technical mechanism is progressive disclosure, not a spirit becoming matter. |
 | **Runic enchanting.** Reimagine programming as enchanting through runes, spells, rituals, grimoires and wards. | Magical alphabets, seals and inscribed amulets. An interpreter gives symbols executable meaning. [6–7] |
 | **Cyberdeck as a spellbook.** What distinguishes a grimoire from a portable programmable device? | Grimoires as stores of procedures and specialized knowledge. A cyberdeck can execute, rather than merely record, instructions. |
 | **To Build a God.** Godhood as capability relative to a domain, not a claim of literal deity. | Creation, demiurgy and a maker relative to its creation. Capability does not confer moral legitimacy. |
 | **The little black mirror.** A phone, with silicon-inscribed information and stored electrical energy, becomes a means of seeing, communicating and affecting distant systems. | Obsidian mirrors and scrying. The interface is similar in appearance; its mechanism is electronics and networking. |
 | **Enchanted lenses and the artificial familiar.** Wearable visual interfaces, an AI assistant and a remote workstation imagined as a system that can mediate perception and action. | Visionary instruments and familiar spirits. Sensors and authorized tools determine actual access. |
-| **Bindfall.** A proposed language combining coding, ciphers and an older lexicon, supporting narrative and executable instructions. | Ritual languages, secret alphabets and incantations. A language needs a grammar and an interpreter rather than inherent sacred power. [7–8] |
 
 The same principle extends to less elaborate examples. A metacognitive cue can redirect attention; an ordinary energy drink can evoke the idea of a potion of restlessness; music, code and ritual can each encode an intended change, although they have different causal mechanisms.
 
@@ -53,7 +51,7 @@ A modern black mirror can connect a user to a remote system or software interloc
 
 The **Ring of Apocalypse** extends the metaphor. I proposed a ring bearing a sigil with an RFID chip for access to a computing system. Historically, inscribed amulets and signet rings could carry symbolic meaning; a signet also served as a practical mark of identity. [6, 10] An RFID token identifies electronically, though a secure authentication design requires more than an identifier alone.
 
-A spellbook and a programming library have a similar relationship to stored procedures. Bindfall makes that comparison deliberately explicit:
+A spellbook and a programming library have a similar relationship to stored procedures. A conceptual vocabulary can make that comparison explicit:
 
 | Computing | Magical vocabulary |
 | --- | --- |
@@ -68,7 +66,7 @@ A spellbook and a programming library have a similar relationship to stored proc
 | Exception | Anomaly |
 | Process | Working |
 
-The first substitution was my proposal; the expanded vocabulary emerged in AI-assisted discussion. This is a conceptual lexicon, not a completed language or a ritual manual.
+This conceptual lexicon emerged from my proposals and AI-assisted discussion. It is not a programming language specification or a ritual manual.
 
 ## IV. Ars Goetia and Project LEGION
 
