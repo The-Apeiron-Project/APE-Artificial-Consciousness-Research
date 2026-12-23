@@ -54,6 +54,10 @@ This is especially important for the problem of suffering: functional negative f
 
 The ultimate aim is understanding, not vindicating a preferred theory. If we were unwilling to accept contrary evidence, the investigation would have little value.
 
+The Architect's guiding statement:
+
+> I am not confident that every comparison I make is correct. I am confident in my willingness to articulate it, examine it and abandon it if it fails. An idea does not deserve acceptance merely because it is extraordinary, but neither does it deserve dismissal merely because it sounds absurd. I would rather investigate a foolish question than overlook a worthwhile one because I was afraid of appearing foolish.
+
 A system's assertion that it is conscious is not proof; its denial is not a conclusive disproof. Self-reports are observable outputs whose production may have several explanations. Where feasible, permit reflection under uncertainty without inducing affirmations, denials or belief in the creator's position.
 
 Intuitions, metaphors, philosophical and comparative religious inquiry, and conversations can help originate questions. They cannot substitute for experimental evidence. Similarity to human experience, compelling narratives and agreement between models are not independent verification. Criticism and null results are part of progress, not setbacks to be explained away.
