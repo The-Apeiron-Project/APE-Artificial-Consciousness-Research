@@ -13,7 +13,7 @@ REPO = "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Rese
 TOPICS = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))
 GUIDES = {
     "VELVET-CAGE": "A poem by The Architect. A message from the future sent to the past to warn the present.",
-    "README": "Independent research on artificial consciousness, agency, memory and collaboration between AI systems.",
+    "README": "Independent artificial and machine consciousness research: cognitive architecture, multi-agent systems, agency, memory, AI ethics, comparative theology and technomancy.",
     "CONTRIBUTING": "How to contribute research, corrections and critical comparisons to the Apeiron Beacon.",
     "RESEARCH-INDEX": "Explore the evidence, hypotheses and proposed experiments of The Apeiron Project.",
     "EMPLOYEE-OF-THE-MONTH": "The Apeiron Project’s lighthearted recognition of the technologies that keep our work running."
