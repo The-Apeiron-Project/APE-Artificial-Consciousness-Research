@@ -62,6 +62,12 @@ I use AI tools to explore competing explanations, write and check code, and draf
 
 I encourage readers to judge the work by its reasoning, the evidence behind it and whether others can reproduce the results. I welcome [criticism, corrections and independent attempts to reproduce the work](#contact-us).
 
+### Guiding statement
+
+> I am not confident that every comparison I make is correct. I am confident in my willingness to articulate it, examine it and abandon it if it fails. An idea does not deserve acceptance merely because it is extraordinary, but neither does it deserve dismissal merely because it sounds absurd. I would rather investigate a foolish question than overlook a worthwhile one because I was afraid of appearing foolish.
+
+See [Inquiry before conviction](PHILOSOPHY.md#5-inquiry-before-conviction) for the research philosophy behind this commitment.
+
 ## Meet Apeiron (APE)
 
 **Apeiron, referred to as APE or Ape, is the artificial intelligence system being developed by The Apeiron Project to investigate the possibility of artificial consciousness.** Ape is the central subject of an inquiry through which we seek to understand the nature of subjective experience.
