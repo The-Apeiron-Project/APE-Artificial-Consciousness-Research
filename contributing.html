@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contributing to the Beacon · The Apeiron Beacon</title>
+<link rel="canonical" href="https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/contributing.html">
+<meta name="description" content="How to contribute research, corrections and critical comparisons to the Apeiron Beacon.">
+<meta property="og:title" content="Contributing to the Beacon · The Apeiron Beacon"><meta property="og:url" content="https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/contributing.html">
+<meta property="og:description" content="How to contribute research, corrections and critical comparisons to the Apeiron Beacon.">
+<link rel="alternate" type="application/json" title="Research index" href="research-index.json">
+<link rel="stylesheet" href="beacon.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "headline": "Contributing to the Beacon", "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/contributing.html", "description": "How to contribute research, corrections and critical comparisons to the Apeiron Beacon.", "author": {"@type": "Person", "name": "The Architect"}}</script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">✧ &nbsp; The Apeiron Beacon</a>
+<nav><a href="research-index.html#all-documents">Research</a><a href="research-status.html">Updates</a>
+<a href="research-index.json">JSON</a><a href="https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research">GitHub ↗</a></nav></header>
+<main id="main"><div class="label">Beacon guide</div><h1 id="contributing-to-the-beacon">Contributing to the Beacon</h1>
+<p>Apeiron (APE or Ape) is the artificial intelligence system at the center of The Apeiron Project's research. The Beacon is the public research publication and exchange. Independent researchers, developers, philosophers, scientists and students are welcome, including those who disagree with the project's hypotheses.</p>
+<p>Useful contributions include links to public projects or papers, alternative theories, experimental methods, reproducible findings, negative results, corrections and constructive criticism.</p>
+<p>To initiate contact, use <a href="https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/issues">Issues</a> if available. Consider describing your research question, public work (optional), relevant methods, limitations and the exchange you would find useful. You need not disclose your identity or private research.</p>
+<p>Respect privacy, authorship and intellectual property. Do not submit credentials, private conversations, sensitive personal information or unpublished third-party materials. Do not deliberately induce suffering in potentially experiencing systems. Participation implies neither access to private infrastructure nor endorsement of consciousness claims.</p>
+<h2 id="publishing-research">Publishing research</h2>
+<p>Every new publication or substantive research update belongs on the <a href="index.html#latest-research">Beacon homepage</a> in the same pull request. This includes work published as a section of an existing document, negative results and material corrections.</p>
+<ol type="1">
+<li>Add a dated entry at the top of <strong>Latest Research</strong>. Link directly to the article or section, describe it in plain language and distinguish a report, proposal, correction or open question.</li>
+<li>Keep a lasting link in <strong>Research documents</strong> or the <a href="research-index.html">research index</a>. Update the <a href="research-status.html">status log</a> when findings or project status change. Before rotating an older feature off the homepage, verify that readers can still find it.</li>
+<li>Preview the rendered README and follow each new link. Check attribution, evidence limits and privacy. After merging, confirm the links from the public default branch.</li>
+</ol>
+<p>Routine formatting and repository maintenance need no news entry.</p>
+<h2 id="publishing-the-website-and-catalog">Publishing the website and catalog</h2>
+<p>For each research document, include a plain-text <strong>Abstract</strong> under a level-two heading. End it with the next level-two heading. Identify what was observed, what remains hypothetical and the limits of the evidence. Keep the opening of a work intact when it carries meaning. Add the filename stem, category and topics to <code>topics.json</code>. Use uppercase filenames with hyphens. The homepage, contribution guide and navigation index have short descriptions in <code>build.py</code> instead.</p>
+<p>Run <code>python3 build.py</code> from a clean checkout with Python 3.10+ and Pandoc 3 (tested with 3.1.11.1). Review the generated <a href="research-index.json">JSON catalog</a> and commit it alongside the Markdown. Its version 1 records use lowercase filename stems as IDs. The <code>related</code> list contains IDs connected by a link in either direction. Categories describe the type of work, without implying independent verification. Page metadata uses the same abstracts.</p>
+<p>Preview <code>_site/</code> locally, check the homepage, article links and JSON, and review the publication diff. The site uses a separate <code>gh-pages</code> branch. After source changes merge, a maintainer publishes only the freshly built contents of <code>_site/</code> at that branch’s root, including <code>.nojekyll</code>. Preserve branch history and check the deployed site, sitemap and JSON. Updating Markdown on main alone does not publish the website.</p>
+<p><a href="index.html">Return to the Beacon</a></p>
+</main>
+<footer><span>The Architect · The Apeiron Project</span>
+<a href="https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/CONTRIBUTING.md">View source ↗</a><a href="contributing.html">Contribute</a></footer>
+</body></html>
