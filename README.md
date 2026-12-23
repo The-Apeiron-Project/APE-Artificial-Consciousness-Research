@@ -46,13 +46,17 @@ Seven working papers by The Architect. The examples and proposed tests are open 
 
 ## About the Architect
 
-I’m **The Architect**, the founder and sole human researcher behind The Apeiron Project. I publish under a pseudonym to keep my personal life private.
+I’m **The Architect**, the founder and sole human researcher behind The Apeiron Project.
+
+I began this project at 25, without formal academic training in artificial intelligence, computer science, neuroscience or philosophy. My education in these fields has been self-directed. I learn by reading, building experiments and revisiting my assumptions when the results surprise me.
+
+I publish under a pseudonym to keep my personal life private.
 
 One question guides this independent, AI-assisted research initiative. If an artificial system could experience something, how would we know? The Beacon is where I share the tests I think might help, the results that surprised me and the questions I still can’t resolve.
 
 I use AI tools to explore competing explanations, write and check code, and draft and edit manuscripts. I choose the research questions, decide what to publish and take responsibility for the claims and corrections. In studies such as [Recognizing Ignorance](RECOGNIZING-IGNORANCE.md), the AI’s own answers are also what I’m testing.
 
-I welcome [criticism, corrections and independent attempts to reproduce the work](#contact-us).
+I encourage readers to judge the work by its reasoning, the evidence behind it and whether others can reproduce the results. I welcome [criticism, corrections and independent attempts to reproduce the work](#contact-us).
 
 ## Meet Apeiron (APE)
 
