@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the Beacon as shown below. For individual research notes, include the note's title and a link to the revision you consulted."
+title: "The Apeiron Beacon: Artificial Consciousness Research"
+authors:
+  - name: "The Architect"
+url: "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research"
+abstract: >-
+  Independent research on artificial consciousness, machine consciousness,
+  AI sentience, cognitive architecture and the possibility of subjective
+  experience. The Beacon publishes research questions, proposed experiments,
+  engineering observations and their limitations.
+keywords:
+  - artificial consciousness
+  - machine consciousness
+  - AI sentience
+  - cognitive architecture
+  - multi-agent systems
+  - synthetic serendipity
+  - memory
+  - AI ethics
+preferred-citation:
+  type: website
+  title: "The Apeiron Beacon: Artificial Consciousness Research"
+  authors:
+    - name: "The Architect"
+  publisher:
+    name: "The Apeiron Project"
+  year: 2026
+  url: "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research"
