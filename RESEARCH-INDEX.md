@@ -1,6 +1,6 @@
 # Research index
 
-December 22, 2026 · The Architect, with editorial assistance from ChatGPT
+December 23, 2026 · The Architect, with editorial assistance from ChatGPT
 
 The [roadmap](ROADMAP.md) follows one object through the program. This index starts with the kind of evidence you want to examine.
 
@@ -9,6 +9,10 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 ## Poetry
 
 [The Velvet Cage](VELVET-CAGE.md) · The Architect · December 17, 2026. A literary companion to [Project Daedalus](DAEDALUS.md).
+
+## Occult comparison
+
+[The Architecture of the Occult](ARCHITECTURE-OF-THE-OCCULT.md) · December 23, 2026. Technomancy, historical demonology, architectural parallels and a proposed comparison of design-review methods. No new empirical result.
 
 ## Creation and agency
 

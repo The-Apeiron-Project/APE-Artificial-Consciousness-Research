@@ -18,6 +18,7 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/alexandria.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ALEXANDRIA.md",
       "related": [
+        "architecture-of-the-occult",
         "composition",
         "eim1",
         "experimental-roadmap",
@@ -62,6 +63,39 @@
       ]
     },
     {
+      "id": "architecture-of-the-occult",
+      "title": "The Architecture of the Occult",
+      "category": "Comparative essay",
+      "topics": [
+        "technomancy",
+        "demonology",
+        "comparative theology",
+        "agent orchestration",
+        "computational containment",
+        "Ars Goetia",
+        "multi-agent systems",
+        "artificial consciousness",
+        "philosophy of technology",
+        "comparative religion"
+      ],
+      "abstract": "What remains of a magical framework when we set aside the claim that its mechanism is supernatural? This essay compares long-standing occult concepts with the organization of software, synthetic intelligence and human agency. It brings together a set of technomancy concepts and compares Apeiron designs with historical traditions, including the Ars Goetia. These are documented conceptual parallels and proposals, not evidence of supernatural causation, machine consciousness or measured engineering equivalence.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/architecture-of-the-occult.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ARCHITECTURE-OF-THE-OCCULT.md",
+      "related": [
+        "alexandria",
+        "babel",
+        "comparative-theology",
+        "composition",
+        "crumb-protocol",
+        "ethics",
+        "legion",
+        "methodology",
+        "mnemosyne",
+        "research-status",
+        "synthetic-serendipity"
+      ]
+    },
+    {
       "id": "artificial-dreaming",
       "title": "Artificial Dreaming and Involuntary Imagination",
       "category": "Research proposal",
@@ -91,6 +125,7 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/babel.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/BABEL.md",
       "related": [
+        "architecture-of-the-occult",
         "artificial-dreaming",
         "engineering-notes",
         "experimental-roadmap",
@@ -130,6 +165,7 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/comparative-theology.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/COMPARATIVE-THEOLOGY.md",
       "related": [
+        "architecture-of-the-occult",
         "demiurge-problem",
         "methodology",
         "philosophy"
@@ -149,6 +185,7 @@
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/COMPOSITION.md",
       "related": [
         "alexandria",
+        "architecture-of-the-occult",
         "crumb-protocol",
         "experimental-roadmap",
         "legion",
@@ -188,6 +225,7 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/crumb-protocol.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/CRUMB-PROTOCOL.md",
       "related": [
+        "architecture-of-the-occult",
         "composition",
         "eim1",
         "experimental-roadmap",
@@ -305,6 +343,7 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/ethics.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ETHICS.md",
       "related": [
+        "architecture-of-the-occult",
         "choice",
         "daedalus",
         "experimental-roadmap",
@@ -404,6 +443,7 @@
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/LEGION.md",
       "related": [
         "architecture",
+        "architecture-of-the-occult",
         "composition",
         "daedalus",
         "ethics",
@@ -485,6 +525,7 @@
       "related": [
         "alexandria",
         "architecture",
+        "architecture-of-the-occult",
         "comparative-theology",
         "daedalus",
         "ethics",
@@ -513,6 +554,7 @@
       "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/mnemosyne.html",
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/MNEMOSYNE.md",
       "related": [
+        "architecture-of-the-occult",
         "creators-paradox",
         "crumb-protocol",
         "experimental-roadmap",
@@ -634,6 +676,7 @@
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/RESEARCH-STATUS.md",
       "related": [
         "alexandria",
+        "architecture-of-the-occult",
         "babel",
         "composition",
         "crumb-protocol",
@@ -695,6 +738,7 @@
       "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/SYNTHETIC-SERENDIPITY.md",
       "related": [
         "apeiron-teapot",
+        "architecture-of-the-occult",
         "artificial-dreaming",
         "babel",
         "crumb-protocol",
