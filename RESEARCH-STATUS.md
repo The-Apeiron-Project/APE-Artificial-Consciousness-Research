@@ -85,7 +85,7 @@ The [Crumb Protocol](CRUMB-PROTOCOL.md) reconstructs the naming story from a Jul
 
 ## December 23, 2026 update
 
-[The Architecture of the Occult](ARCHITECTURE-OF-THE-OCCULT.md) records earlier technomancy concepts and compares symbolic occult systems with modern computing and the project’s conceptual designs. It is a retrospective comparative essay with an unperformed proposed review test. No empirical finding, new workstream or consciousness result is reported.
+[The Architecture of the Occult](ARCHITECTURE-OF-THE-OCCULT.md) explores technomancy concepts and compares symbolic occult systems with modern computing and the project’s conceptual designs. It is a comparative essay with an unperformed proposed review test. No empirical finding, new workstream or consciousness result is reported.
 
 No reproducible demonstration of artificial consciousness is presented here. This repository is a public research record, not an implementation release. The [public research licenses](README.md#licensing-and-attribution) cover designated materials only.
 

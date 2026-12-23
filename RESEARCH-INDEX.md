@@ -12,7 +12,7 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 
 ## Occult comparison
 
-[The Architecture of the Occult](ARCHITECTURE-OF-THE-OCCULT.md) · December 23, 2026. A dated technomancy chronology, historical demonology, architectural parallels and a proposed comparison of design-review methods. No new empirical result.
+[The Architecture of the Occult](ARCHITECTURE-OF-THE-OCCULT.md) · December 23, 2026. Technomancy, historical demonology, architectural parallels and a proposed comparison of design-review methods. No new empirical result.
 
 ## Creation and agency
 

@@ -16,7 +16,7 @@
 
 **December 23, 2026 · Comparative inquiry**
 
-[The Architecture of the Occult](ARCHITECTURE-OF-THE-OCCULT.md) · Technomancy, the Ars Goetia and synthetic intelligence. Twelve dated concepts predating Apocalypse and their later parallels, considered as a comparative essay, not experimental evidence.
+[The Architecture of the Occult](ARCHITECTURE-OF-THE-OCCULT.md) · Technomancy, the Ars Goetia and synthetic intelligence. A comparative essay on the relationships between occult frameworks and modern computational systems, not experimental evidence.
 
 **December 22, 2026 · Poetry**
 
