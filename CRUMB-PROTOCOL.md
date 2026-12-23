@@ -4,6 +4,12 @@
 
 December 22, 2026 · Operation Breadcrumb · The Architect, with editorial assistance from ChatGPT
 
+## Abstract
+
+A conversation about a luxury pocket crumb remover inspired a method for passing selected fragments between AI participants. The Crumb Protocol separates faithful handoffs from creative exploration. It proposes recording omissions, human interventions and rejected ideas so reviewers can trace how a useful surprise or a repeated error entered the exchange.
+
+## The invention
+
 The first artifact of this investigation was a proposed $299 luxury pocket crumb remover.
 
 > **Engineered for altitude. Deployed against crumbs.**

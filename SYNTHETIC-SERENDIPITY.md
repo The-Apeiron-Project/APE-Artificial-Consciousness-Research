@@ -2,6 +2,12 @@
 
 December 22, 2026 · Operation Breadcrumb · Research objective · The Architect, with editorial assistance from ChatGPT
 
+## Abstract
+
+Can researchers increase the chance of a useful discovery without specifying it in advance? Synthetic Serendipity proposes recording expectations before a trial, then judging surprise, usefulness and credibility separately. The approach asks whose expectations changed and how an observer’s intervention shaped the idea.
+
+## Defining the ambition
+
 Can we deliberately create opportunities for a discovery we could never have specified in advance?
 
 Synthetic serendipity is an independent ambition for Apeiron. The [Crumb Protocol](CRUMB-PROTOCOL.md) is one way to investigate it. The ambition would still matter if a different method proved more useful than relaying fragments.

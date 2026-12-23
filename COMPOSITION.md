@@ -2,6 +2,12 @@
 
 December 19, 2026 · Architecture proposals by The Architect
 
+## Abstract
+
+A revised drawing exposes four distinct decisions in building an AI system. Which models can the hardware support, how should specialists collaborate, when should capabilities be combined through training, and what work calls for a dedicated specialist? The essay connects the Big Bang Protocol, LEGION, Genesis Assembler and Rattle through that example.
+
+## A revised drawing
+
 A revised teapot drawing arrives while a reviewer is still checking the old one. Which parts of the system need to change? Four proposals address different parts of that question.
 
 ## Big Bang Protocol

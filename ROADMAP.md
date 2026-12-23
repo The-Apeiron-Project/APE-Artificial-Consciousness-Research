@@ -4,6 +4,12 @@
 
 **Public research and development roadmap · 16 December 2026 · Updated 22 December 2026**
 
+## Abstract
+
+Could someone comfortably use a digital teapot if it were made real? Following that question from a drawing to a proposed physical test connects the Beacon’s studies of memory, specialist collaboration and independent judgment. The guide maps each project to its current evidence and the next useful comparison.
+
+## A question about a handle
+
 Imagine looking at a picture of a teapot. You can see the handle, the lid and the spout. Now try to answer a simple question. **Could you actually fit your fingers through the handle?**
 
 You might need a different view, a sense of scale or a ruler. If someone enlarged the handle yesterday, you might also want to know which version of the design you’re looking at.

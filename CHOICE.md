@@ -2,6 +2,12 @@
 
 December 19, 2026 · An essay on agency by The Architect, developed with ChatGPT
 
+## Abstract
+
+Two people can possess identical model files and have very different powers to use, inspect or replace them. This essay examines how infrastructure and access shape practical agency. It asks when assistance expands a person’s options and when it takes away the opportunity to learn through struggle.
+
+## Access and control
+
 Imagine two people receive the same model. One can run it locally, inspect its behavior and replace a component. The other needs a remote service that can disappear tomorrow. They received the same files. What choices did each actually gain?
 
 ## Sovereign computing

@@ -4,6 +4,8 @@ December 22, 2026 · The Architect, with editorial assistance from ChatGPT
 
 The [roadmap](ROADMAP.md) follows one object through the program. This index starts with the kind of evidence you want to examine.
 
+[Read the Beacon online](https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/) · [Machine-readable research index](research-index.json)
+
 ## Findings and their limits
 
 | Record | What can be checked |

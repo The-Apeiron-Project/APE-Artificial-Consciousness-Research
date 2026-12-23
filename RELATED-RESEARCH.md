@@ -1,5 +1,11 @@
 # Related research and comparative creator studies
 
+## Abstract
+
+This guide invites comparisons across artificial consciousness, cognitive architecture, artificial life and AI welfare. It asks how independent work and accounts of creation can inform research questions, which assumptions can be compared and where an analogy needs separate empirical support.
+
+## Comparative inquiry
+
 Apeiron (APE or Ape) is the artificial intelligence system being developed by The Apeiron Project. The Beacon welcomes discovery of independent work on artificial consciousness, machine consciousness, artificial selfhood, artificial life, cognitive architecture and AI welfare.
 
 The comparative research program asks how different creators define their objectives, locate identity, design experiments, allocate autonomy, handle uncertainty, respond to failures and understand their responsibilities.

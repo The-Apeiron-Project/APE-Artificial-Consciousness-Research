@@ -8,6 +8,8 @@
 >
 > This beacon exists not to proclaim success, but to establish contact.
 
+[Read the Beacon online](https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/) · [Machine-readable research index](research-index.json)
+
 ## Latest Research
 
 **December 22, 2026 · Operation Breadcrumb**

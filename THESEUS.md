@@ -4,6 +4,12 @@
 
 December 22, 2026 · Proposed study · The Architect, with editorial assistance from ChatGPT
 
+## Abstract
+
+Project Theseus proposes switching a conversation from one language model to another and back again. Restart and missing-context comparisons test whether a correction survives, whether the next model uses it and whether it credits the source. These measures probe information continuity while leaving subjective identity unresolved.
+
+## Changing models
+
 Halfway through a conversation, APE changes the model generating its replies. The conversation continues. A reader might notice a different style or nothing at all. What would count as evidence that something important was preserved?
 
 ## A return journey

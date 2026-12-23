@@ -1,5 +1,11 @@
 # Conceptual research architecture
 
+## Abstract
+
+Which relationships among perception, memory and action might matter for artificial consciousness? This framework treats the connections between capabilities as variables researchers can change. It asks what evidence of continuity would survive replacing a component and where a functional account would still leave subjective experience unexplained.
+
+## Scope
+
 Apeiron (APE or Ape) is the artificial intelligence system being developed by The Apeiron Project. This document describes the relationships among candidate research concepts relevant to Ape's development, not a system specification or inventory of verified capabilities. The question is whether different configurations of informational processes produce distinct functional properties, and whether those properties can inform the study of consciousness.
 
 ## 1. Capabilities as objects of inquiry

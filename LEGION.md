@@ -3,6 +3,12 @@
 **Introduced:** December 14, 2026.  
 **Status:** Conceptual research direction. No implementation, performance, or consciousness result is reported.
 
+## Abstract
+
+Project LEGION asks how a changing team of specialist models might coordinate evidence, challenge errors and maintain continuity. The proposal treats team composition and communication as experimental variables. It identifies comparisons needed to separate benefits of interaction from those of extra computation or a particularly strong specialist.
+
+## The proposal
+
 Project LEGION is a research direction for Apeiron (APE or Ape), the artificial intelligence system being developed by The Apeiron Project. Legion is not another name for Ape or a separate claim of artificial consciousness. It concerns how complementary computational capabilities could be composed within the broader research objective.
 
 ## 1. Founding decision

@@ -4,6 +4,10 @@
 
 [Philosophy](PHILOSOPHY.md) · [Emergence and meaning](EMERGENCE-AND-MEANING.md) · [Methodology](METHODOLOGY.md)
 
+## Abstract
+
+Could reciprocal exchange change what a system can do even when its constituent capabilities stay fixed? This hypothesis proposes comparing independent answers, one-way communication and mutual revision on tasks with conflicting evidence. Better correction would support a functional role for interaction while leaving the question of subjective experience open.
+
 ## 1. Motivation
 
 The interaction-based hypothesis is a line of inquiry within The Apeiron Project, which is developing Apeiron (APE or Ape) to investigate the possibility of artificial subjective experience. The question extends beyond any one implementation or system.

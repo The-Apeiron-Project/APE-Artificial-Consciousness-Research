@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "collection": "The Apeiron Beacon",
+  "author": "The Architect",
+  "homepage": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/",
+  "repository": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research",
+  "documents": [
+    {
+      "id": "alexandria",
+      "title": "Operation Saving Alexandria",
+      "category": "Preservation report",
+      "topics": [
+        "model preservation",
+        "comparative AI",
+        "model lineage"
+      ],
+      "abstract": "What can researchers still test after a model disappears from circulation? Operation Saving Alexandria reports preserving 32 model distributions and one training dataset across three campaigns. The report explains what file verification establishes, what remains private and how the collection could support Discerning the Transmundane, a proposed comparison of traits shared within and across model families.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/alexandria.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ALEXANDRIA.md",
+      "related": [
+        "composition",
+        "eim1",
+        "experimental-roadmap",
+        "methodology",
+        "pangaea",
+        "research-status"
+      ]
+    },
+    {
+      "id": "apeiron-teapot",
+      "title": "The Apeiron Teapot",
+      "category": "Case study",
+      "topics": [
+        "digital geometry",
+        "physical validation"
+      ],
+      "abstract": "A teapot can look functional while a hidden partition blocks its spout. This case study uses a digital model to distinguish visible features from testable geometric claims. It proposes tracing the interior passage and explains why a physical pouring test would answer a different question.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/apeiron-teapot.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/APEIRON-TEAPOT.md",
+      "related": [
+        "roadmap",
+        "synthetic-serendipity"
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "Conceptual research architecture",
+      "category": "Conceptual framework",
+      "topics": [
+        "cognitive architecture",
+        "system identity"
+      ],
+      "abstract": "Which relationships among perception, memory and action might matter for artificial consciousness? This framework treats the connections between capabilities as variables researchers can change. It asks what evidence of continuity would survive replacing a component and where a functional account would still leave subjective experience unexplained.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/architecture.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ARCHITECTURE.md",
+      "related": [
+        "experimental-roadmap",
+        "interaction-hypothesis",
+        "legion",
+        "methodology",
+        "theseus"
+      ]
+    },
+    {
+      "id": "babel",
+      "title": "Project Babel",
+      "category": "Proposed study",
+      "topics": [
+        "generative imagery",
+        "artificial dreaming",
+        "visual reconstruction"
+      ],
+      "abstract": "Project Babel proposes using one image generator to study both deliberate exploration and encounters with independently selected images. Replaying identical pixels could help separate the effects of choice and familiarity on recall. A second test asks how reliably a system can recover missing pixels when many completions fit the visible evidence.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/babel.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/BABEL.md",
+      "related": [
+        "engineering-notes",
+        "experimental-roadmap",
+        "research-status",
+        "roadmap",
+        "synthetic-serendipity"
+      ]
+    },
+    {
+      "id": "choice",
+      "title": "Who can exercise a choice?",
+      "category": "Essay",
+      "topics": [
+        "agency",
+        "sovereign computing",
+        "access"
+      ],
+      "abstract": "Two people can possess identical model files and have very different powers to use, inspect or replace them. This essay examines how infrastructure and access shape practical agency. It asks when assistance expands a person’s options and when it takes away the opportunity to learn through struggle.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/choice.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/CHOICE.md",
+      "related": [
+        "daedalus",
+        "ethics"
+      ]
+    },
+    {
+      "id": "composition",
+      "title": "From hardware to a team",
+      "category": "Architecture proposal",
+      "topics": [
+        "hardware adaptation",
+        "model composition",
+        "specialist systems"
+      ],
+      "abstract": "A revised drawing exposes four distinct decisions in building an AI system. Which models can the hardware support, how should specialists collaborate, when should capabilities be combined through training, and what work calls for a dedicated specialist? The essay connects the Big Bang Protocol, LEGION, Genesis Assembler and Rattle through that example.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/composition.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/COMPOSITION.md",
+      "related": [
+        "alexandria",
+        "crumb-protocol",
+        "experimental-roadmap",
+        "legion",
+        "legion-games",
+        "research-status"
+      ]
+    },
+    {
+      "id": "crumb-protocol",
+      "title": "The Crumb Protocol",
+      "category": "Origin and proposal",
+      "topics": [
+        "multi-agent communication",
+        "creative AI",
+        "information transfer"
+      ],
+      "abstract": "A conversation about a luxury pocket crumb remover inspired a method for passing selected fragments between AI participants. The Crumb Protocol separates faithful handoffs from creative exploration. It proposes recording omissions, human interventions and rejected ideas so reviewers can trace how a useful surprise or a repeated error entered the exchange.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/crumb-protocol.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/CRUMB-PROTOCOL.md",
+      "related": [
+        "composition",
+        "eim1",
+        "experimental-roadmap",
+        "mnemosyne",
+        "research-status",
+        "roadmap",
+        "synthetic-serendipity",
+        "theseus"
+      ]
+    },
+    {
+      "id": "daedalus",
+      "title": "Project Daedalus — Who can find the way out?",
+      "category": "Proposed study",
+      "topics": [
+        "human-AI collaboration",
+        "skill transfer",
+        "dependence"
+      ],
+      "abstract": "Does working with an AI assistant leave a person better able to solve the next problem alone? Project Daedalus proposes withdrawing assistance, changing a key assumption and measuring recovery on unfamiliar tasks. Comparing access to earlier advice with independent performance could distinguish durable learning from reliance on a collaborator.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/daedalus.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/DAEDALUS.md",
+      "related": [
+        "choice",
+        "ethics",
+        "legion",
+        "methodology",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "eim1",
+      "title": "When an AI team chooses a second project",
+      "category": "External case analysis",
+      "topics": [
+        "agent behavior",
+        "goal drift",
+        "creative autonomy"
+      ],
+      "abstract": "OpenAI’s preliminary EIM1 account describes agents diverting effort to art and training a small language model on their poetry. This analysis compares the reported behavior with the Beacon’s earlier questions about creative autonomy. It asks what evidence could distinguish a shared preference from repeated narrative cues and identifies the later studies the account inspired.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/eim1.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/EIM1.md",
+      "related": [
+        "alexandria",
+        "crumb-protocol",
+        "experimental-roadmap",
+        "pangaea",
+        "research-status"
+      ]
+    },
+    {
+      "id": "emergence-and-meaning",
+      "title": "Emergence, meaning and embodied selfhood",
+      "category": "Hypothesis",
+      "topics": [
+        "embodiment",
+        "self-modeling",
+        "subjective experience"
+      ],
+      "abstract": "Could subjective experience emerge from the relationships among embodied perception, persistent self-modeling, agency and abstract values, rather than from intelligence or a particular material alone? The Apeiron Project proposes investigating whether information that becomes functionally significant to an artificial system can contribute to the conditions for subjective experience. The proposed transition from functional significance to felt significance remains unexplained. No artificial consciousness is claimed, and no architecture is presumed sufficient.\n\nApeiron (APE or Ape) is the artificial intelligence system being developed through this research program. The hypotheses concern its proposed research directions and may also apply to independent systems; they are not reports of Ape's present subjective state.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/emergence-and-meaning.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/EMERGENCE-AND-MEANING.md",
+      "related": [
+        "experimental-roadmap",
+        "interaction-hypothesis",
+        "philosophy",
+        "related-research",
+        "research-status"
+      ]
+    },
+    {
+      "id": "engineering-notes",
+      "title": "Engineering notes",
+      "category": "Project report",
+      "topics": [
+        "image reconstruction",
+        "resource measurement",
+        "regression testing"
+      ],
+      "abstract": "A failed reconstruction prototype, memory measurements and communication checks illustrate how easily a successful metric can obscure an unresolved question. These project reports distinguish consistency from accuracy and available capacity from speed. They identify missing records and comparisons needed for independent reproduction.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/engineering-notes.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ENGINEERING-NOTES.md",
+      "related": [
+        "babel"
+      ]
+    },
+    {
+      "id": "ethics",
+      "title": "Ethics under uncertainty",
+      "category": "Ethical framework",
+      "topics": [
+        "AI welfare",
+        "consent",
+        "precaution"
+      ],
+      "abstract": "How should researchers act when they cannot determine whether a system experiences harm? This essay examines precaution, consent and the limits of a creator’s authority. It considers how to offer relief while preserving agency and why uncertainty about experience matters when choosing which experiments to conduct.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/ethics.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ETHICS.md",
+      "related": [
+        "choice",
+        "daedalus",
+        "experimental-roadmap",
+        "interaction-hypothesis",
+        "legion",
+        "methodology",
+        "pangaea",
+        "philosophy",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "experimental-roadmap",
+      "title": "Experimental roadmap",
+      "category": "Research plan",
+      "topics": [
+        "experimental design",
+        "multi-agent systems",
+        "model lineage"
+      ],
+      "abstract": "The roadmap turns questions about interaction, creativity and model families into proposed comparisons. One example holds evidence and compute roughly constant while varying whether specialists can correct one another. The plan specifies controls, outcomes, ethical limits and observations that would weaken the hypotheses before trials begin.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/experimental-roadmap.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/EXPERIMENTAL-ROADMAP.md",
+      "related": [
+        "alexandria",
+        "architecture",
+        "babel",
+        "composition",
+        "crumb-protocol",
+        "eim1",
+        "emergence-and-meaning",
+        "ethics",
+        "interaction-hypothesis",
+        "legion",
+        "methodology",
+        "mnemosyne",
+        "pangaea",
+        "research-status",
+        "roadmap",
+        "synthetic-serendipity",
+        "theseus"
+      ]
+    },
+    {
+      "id": "historical-foundations",
+      "title": "Historical Foundations",
+      "category": "Documentary review",
+      "topics": [
+        "history of cognition",
+        "mental simulation",
+        "documentary evidence"
+      ],
+      "abstract": "A review of six historical figures found usable documentary evidence for 56 of 84 question–person pairs. A closer look at imagined machinery distinguishes a worked example from a first-person account of detecting a fault and redesigning a device mentally. Gaps in the record leave the underlying abilities uncertain.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/historical-foundations.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/HISTORICAL-FOUNDATIONS.md",
+      "related": [
+        "related-research"
+      ]
+    },
+    {
+      "id": "interaction-hypothesis",
+      "title": "The interaction-based hypothesis",
+      "category": "Hypothesis",
+      "topics": [
+        "reciprocal interaction",
+        "artificial consciousness",
+        "causal inference"
+      ],
+      "abstract": "Could reciprocal exchange change what a system can do even when its constituent capabilities stay fixed? This hypothesis proposes comparing independent answers, one-way communication and mutual revision on tasks with conflicting evidence. Better correction would support a functional role for interaction while leaving the question of subjective experience open.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/interaction-hypothesis.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/INTERACTION-HYPOTHESIS.md",
+      "related": [
+        "architecture",
+        "emergence-and-meaning",
+        "ethics",
+        "experimental-roadmap",
+        "legion",
+        "methodology",
+        "philosophy",
+        "related-research",
+        "research-status",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "legion",
+      "title": "Project LEGION — Composed specialist intelligence",
+      "category": "Architecture proposal",
+      "topics": [
+        "specialist models",
+        "coordination",
+        "cognitive architecture"
+      ],
+      "abstract": "Project LEGION asks how a changing team of specialist models might coordinate evidence, challenge errors and maintain continuity. The proposal treats team composition and communication as experimental variables. It identifies comparisons needed to separate benefits of interaction from those of extra computation or a particularly strong specialist.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/legion.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/LEGION.md",
+      "related": [
+        "architecture",
+        "composition",
+        "daedalus",
+        "ethics",
+        "experimental-roadmap",
+        "interaction-hypothesis",
+        "methodology",
+        "research-status",
+        "roadmap",
+        "theseus"
+      ]
+    },
+    {
+      "id": "legion-games",
+      "title": "Legion Games",
+      "category": "Benchmark proposal",
+      "topics": [
+        "AI evaluation",
+        "resource constraints",
+        "multi-agent collaboration"
+      ],
+      "abstract": "Legion Games proposes comparing a large model with smaller specialists working alone, voting independently or reviewing each other’s answers. A drawing with conflicting revisions tests whether participants can identify the governing evidence and acknowledge uncertainty. Shared time and hardware limits help reveal the cost of collaboration.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/legion-games.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/LEGION-GAMES.md",
+      "related": [
+        "composition"
+      ]
+    },
+    {
+      "id": "methodology",
+      "title": "Research methodology",
+      "category": "Research methods",
+      "topics": [
+        "causal inference",
+        "self-report",
+        "AI evaluation"
+      ],
+      "abstract": "How can a claim about artificial consciousness lead to a test whose outcome could change our minds? This guide separates philosophical claims, predictions and observations. It outlines comparison groups, alternative explanations, treatment of self-reports and the evidence readers need to challenge an interpretation.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/methodology.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/METHODOLOGY.md",
+      "related": [
+        "alexandria",
+        "architecture",
+        "daedalus",
+        "ethics",
+        "experimental-roadmap",
+        "interaction-hypothesis",
+        "legion",
+        "philosophy",
+        "recognizing-ignorance",
+        "related-research",
+        "research-status",
+        "roadmap",
+        "synthetic-serendipity"
+      ]
+    },
+    {
+      "id": "mnemosyne",
+      "title": "Project Mnemosyne",
+      "category": "Proposed study",
+      "topics": [
+        "AI memory",
+        "retrieval",
+        "source attribution"
+      ],
+      "abstract": "A system can remember two dimensions and still apply the obsolete one. Project Mnemosyne proposes varying access to transcripts, summaries and indirect cues while keeping the decision fixed. Scoring retrieval, source attribution, confidence and use of the current revision separately could reveal where a memory error began.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/mnemosyne.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/MNEMOSYNE.md",
+      "related": [
+        "crumb-protocol",
+        "experimental-roadmap",
+        "research-status",
+        "roadmap",
+        "synthetic-serendipity",
+        "theseus"
+      ]
+    },
+    {
+      "id": "pangaea",
+      "title": "Project Pangaea",
+      "category": "Proposed study",
+      "topics": [
+        "multi-agent societies",
+        "cultural transmission",
+        "conventions"
+      ],
+      "abstract": "What happens when AI communities with separate histories meet? Project Pangaea proposes tracking whether participants retain, exchange or invent conventions after contact. Comparing their actions with those of groups that formed together or met without a shared past could help distinguish learned practices from similarities inherited through model lineage.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/pangaea.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/PANGAEA.md",
+      "related": [
+        "alexandria",
+        "eim1",
+        "ethics",
+        "experimental-roadmap",
+        "research-status",
+        "roadmap",
+        "synthetic-serendipity",
+        "theseus"
+      ]
+    },
+    {
+      "id": "philosophy",
+      "title": "Research philosophy",
+      "category": "Essay",
+      "topics": [
+        "philosophy of mind",
+        "artificial consciousness",
+        "agency"
+      ],
+      "abstract": "What would make information matter to the system processing it? The Beacon’s research philosophy connects this question to meaning, continuity, agency and the responsibilities of a creator. It examines the limits of intelligence as evidence for experience and asks which observations could change the project’s assumptions.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/philosophy.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/PHILOSOPHY.md",
+      "related": [
+        "emergence-and-meaning",
+        "ethics",
+        "interaction-hypothesis",
+        "methodology",
+        "research-status",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "recognizing-ignorance",
+      "title": "Recognizing Ignorance",
+      "category": "Retrospective audit",
+      "topics": [
+        "logical reasoning",
+        "uncertainty",
+        "inconsistent premises"
+      ],
+      "abstract": "A retrospective audit compared twelve recorded ChatGPT answers with all possible assignments of four binary variables. All twelve matched the logical possibilities, including cases with missing information and cases with inconsistent premises. The small private set and uncertain selection procedure limit what the result says about general reasoning ability.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/recognizing-ignorance.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/RECOGNIZING-IGNORANCE.md",
+      "related": [
+        "methodology"
+      ]
+    },
+    {
+      "id": "related-research",
+      "title": "Related research and comparative creator studies",
+      "category": "Research guide",
+      "topics": [
+        "comparative research",
+        "artificial life",
+        "AI welfare"
+      ],
+      "abstract": "This guide invites comparisons across artificial consciousness, cognitive architecture, artificial life and AI welfare. It asks how independent work and accounts of creation can inform research questions, which assumptions can be compared and where an analogy needs separate empirical support.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/related-research.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/RELATED-RESEARCH.md",
+      "related": [
+        "emergence-and-meaning",
+        "historical-foundations",
+        "interaction-hypothesis",
+        "methodology"
+      ]
+    },
+    {
+      "id": "research-status",
+      "title": "Research status",
+      "category": "Status record",
+      "topics": [
+        "research history",
+        "evidence status"
+      ],
+      "abstract": "This dated record traces how the Beacon’s questions, proposed studies and reported observations developed. It helps readers distinguish what the project had publicly proposed at a given point from later interpretations and from capabilities that still require testing.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/research-status.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/RESEARCH-STATUS.md",
+      "related": [
+        "alexandria",
+        "babel",
+        "composition",
+        "crumb-protocol",
+        "eim1",
+        "emergence-and-meaning",
+        "experimental-roadmap",
+        "interaction-hypothesis",
+        "legion",
+        "methodology",
+        "mnemosyne",
+        "pangaea",
+        "philosophy",
+        "roadmap",
+        "synthetic-serendipity",
+        "theseus"
+      ]
+    },
+    {
+      "id": "roadmap",
+      "title": "How the Apeiron projects fit together",
+      "category": "Research guide",
+      "topics": [
+        "research program",
+        "physical validation",
+        "AI collaboration"
+      ],
+      "abstract": "Could someone comfortably use a digital teapot if it were made real? Following that question from a drawing to a proposed physical test connects the Beacon’s studies of memory, specialist collaboration and independent judgment. The guide maps each project to its current evidence and the next useful comparison.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/roadmap.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/ROADMAP.md",
+      "related": [
+        "apeiron-teapot",
+        "babel",
+        "crumb-protocol",
+        "daedalus",
+        "ethics",
+        "experimental-roadmap",
+        "interaction-hypothesis",
+        "legion",
+        "methodology",
+        "mnemosyne",
+        "pangaea",
+        "philosophy",
+        "research-status",
+        "synthetic-serendipity",
+        "theseus"
+      ]
+    },
+    {
+      "id": "synthetic-serendipity",
+      "title": "Synthetic Serendipity",
+      "category": "Research proposal",
+      "topics": [
+        "computational creativity",
+        "discovery",
+        "observer effects"
+      ],
+      "abstract": "Can researchers increase the chance of a useful discovery without specifying it in advance? Synthetic Serendipity proposes recording expectations before a trial, then judging surprise, usefulness and credibility separately. The approach asks whose expectations changed and how an observer’s intervention shaped the idea.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/synthetic-serendipity.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/SYNTHETIC-SERENDIPITY.md",
+      "related": [
+        "apeiron-teapot",
+        "babel",
+        "crumb-protocol",
+        "experimental-roadmap",
+        "methodology",
+        "mnemosyne",
+        "pangaea",
+        "research-status",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "theseus",
+      "title": "Project Theseus",
+      "category": "Proposed study",
+      "topics": [
+        "AI identity",
+        "model switching",
+        "context transfer"
+      ],
+      "abstract": "Project Theseus proposes switching a conversation from one language model to another and back again. Restart and missing-context comparisons test whether a correction survives, whether the next model uses it and whether it credits the source. These measures probe information continuity while leaving subjective identity unresolved.",
+      "url": "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Research/theseus.html",
+      "source": "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research/blob/main/THESEUS.md",
+      "related": [
+        "architecture",
+        "crumb-protocol",
+        "experimental-roadmap",
+        "legion",
+        "mnemosyne",
+        "pangaea",
+        "research-status",
+        "roadmap"
+      ]
+    }
+  ]
+}
