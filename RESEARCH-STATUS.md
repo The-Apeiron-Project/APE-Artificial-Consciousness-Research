@@ -83,6 +83,6 @@ The [Crumb Protocol](CRUMB-PROTOCOL.md) reconstructs the naming story from a Jul
 
 [Synthetic Serendipity](SYNTHETIC-SERENDIPITY.md) is a research objective. [Pangaea](PANGAEA.md), [Babel](BABEL.md), [Theseus](THESEUS.md) and [Mnemosyne](MNEMOSYNE.md) propose studies. The expanded [Genesis comparison](COMPOSITION.md#genesis-assembler) and [relay experiment](EXPERIMENTAL-ROADMAP.md#testing-the-crumb-protocol) report no performance advantage.
 
-No reproducible demonstration of artificial consciousness is presented here. This repository is a public research record, not an implementation release. No reuse license is implied.
+No reproducible demonstration of artificial consciousness is presented here. This repository is a public research record, not an implementation release. The [public research licenses](README.md#licensing-and-attribution) cover designated materials only.
 
 [Return to the Beacon](README.md)

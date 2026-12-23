@@ -8,6 +8,10 @@ To initiate contact, use [Issues](https://github.com/The-Apeiron-Project/APE-Art
 
 Respect privacy, authorship and intellectual property. Do not submit credentials, private conversations, sensitive personal information or unpublished third-party materials. Do not deliberately induce suffering in potentially experiencing systems. Participation implies neither access to private infrastructure nor endorsement of consciousness claims.
 
+## Reuse and contributions
+
+Review the [licensing terms](README.md#licensing-and-attribution). Identify third-party sources and permissions before submitting material. Mark verification scripts intended for MIT release with their copyright holder and SPDX-License-Identifier: MIT. Flag any exceptions for review before inclusion.
+
 ## Publishing research
 
 Every new publication or substantive research update belongs on the [Beacon homepage](README.md#latest-research) in the same pull request. This includes work published as a section of an existing document, negative results and material corrections.
