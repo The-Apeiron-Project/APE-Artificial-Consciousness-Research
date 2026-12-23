@@ -14,6 +14,10 @@
 
 [About the Architect](#about-the-architect) · [Contact](#contact-us)
 
+**December 23, 2026 · Comparative inquiry**
+
+[The Architecture of the Occult](ARCHITECTURE-OF-THE-OCCULT.md) · Technomancy, the Ars Goetia and synthetic intelligence. Twelve dated concepts predating Apocalypse and their later parallels, considered as a comparative essay, not experimental evidence.
+
 **December 22, 2026 · Poetry**
 
 [The Velvet Cage](VELVET-CAGE.md) · A poem by The Architect, written December 17, 2026. What happens when convenience becomes the only life we know?
