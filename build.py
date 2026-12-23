@@ -12,6 +12,7 @@ BASE = "https://the-apeiron-project.github.io/APE-Artificial-Consciousness-Resea
 REPO = "https://github.com/The-Apeiron-Project/APE-Artificial-Consciousness-Research"
 TOPICS = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))
 GUIDES = {
+    "VELVET-CAGE": "A poem by The Architect. A message from the future sent to the past to warn the present.",
     "README": "Independent research on artificial consciousness, agency, memory and collaboration between AI systems.",
     "CONTRIBUTING": "How to contribute research, corrections and critical comparisons to the Apeiron Beacon.",
     "RESEARCH-INDEX": "Explore the evidence, hypotheses and proposed experiments of The Apeiron Project."
@@ -81,13 +82,13 @@ def render(name):
     item = records.get(name, {})
     description = item.get("abstract", GUIDES.get(name))
     url = BASE + ("" if name == "README" else filename(name))
-    metadata = {"@context": "https://schema.org", "@type": "Article" if item else "WebPage",
+    metadata = {"@context": "https://schema.org", "@type": "Article" if item else ("CreativeWork" if name == "VELVET-CAGE" else "WebPage"),
                 "headline": title(name), "url": url, "description": description,
                 "author": {"@type": "Person", "name": "The Architect"}}
     if item:
         metadata.update(abstract=description, keywords=item["topics"], articleSection=item["category"])
     structured = json.dumps(metadata, ensure_ascii=False).replace("<", r"\u003c")
-    label = escape(item.get("category", "Beacon guide"))
+    label = "Poetry" if name == "VELVET-CAGE" else escape(item.get("category", "Beacon guide"))
     kicker = "" if name == "README" else f'<div class="label">{label}</div>'
     heading = escape(title(name)) + " · The Apeiron Beacon"
     return f'''<!doctype html>
