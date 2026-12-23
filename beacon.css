@@ -1,6 +1,6 @@
 :root{color-scheme:dark;--ink:#ebf1ef;--accent:#82e4d2;--rule:#304249;--gold:#ffd18d;background:#0b151c;color:var(--ink);font:18px/1.7 system-ui,sans-serif}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 76% 0,#143034,transparent 40rem) no-repeat;background-size:100% 58rem}
+body{margin:0;background:radial-gradient(ellipse 40rem 58rem at 76% 0,#143034,transparent) no-repeat}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
 a:hover,a:focus-visible{color:var(--gold)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
