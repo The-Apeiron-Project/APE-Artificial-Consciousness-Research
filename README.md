@@ -14,13 +14,17 @@
 
 [About the Architect](#about-the-architect) · [Contact](#contact-us)
 
+**December 28, 2026 · Attribution correction**
+
+[The Velvet Cage](VELVET-CAGE.md) · The earliest documented version dates to June 12, 2026, not December 17. The poem and its later epigraph remain unchanged.
+
 **December 23, 2026 · Comparative inquiry**
 
 [The Architecture of the Occult](ARCHITECTURE-OF-THE-OCCULT.md) · Technomancy, the Ars Goetia and synthetic intelligence. A comparative essay on the relationships between occult frameworks and modern computational systems, not experimental evidence.
 
 **December 22, 2026 · Poetry**
 
-[The Velvet Cage](VELVET-CAGE.md) · A poem by The Architect, written December 17, 2026. What happens when convenience becomes the only life we know?
+[The Velvet Cage](VELVET-CAGE.md) · A poem by The Architect, first documented June 12, 2026. What happens when convenience becomes the only life we know?
 
 **December 22, 2026 · Creation and agency**
 
