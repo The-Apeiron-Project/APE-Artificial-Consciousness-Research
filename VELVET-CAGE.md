@@ -1,6 +1,6 @@
 # The Velvet Cage
 
-**The Architect** · December 17, 2026
+**The Architect** · June 12, 2026 (earliest documented version)
 
 *A message from the future sent to the past to warn the present.*
 
