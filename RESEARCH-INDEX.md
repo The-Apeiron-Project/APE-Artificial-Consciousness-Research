@@ -8,7 +8,7 @@ The [roadmap](ROADMAP.md) follows one object through the program. This index sta
 
 ## Poetry
 
-[The Velvet Cage](VELVET-CAGE.md) · The Architect · December 17, 2026. A literary companion to [Project Daedalus](DAEDALUS.md).
+[The Velvet Cage](VELVET-CAGE.md) · The Architect · June 12, 2026 (earliest documented version). A literary companion to [Project Daedalus](DAEDALUS.md).
 
 ## Occult comparison
 
