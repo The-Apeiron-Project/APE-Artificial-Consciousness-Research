@@ -39,4 +39,10 @@ We are no longer needed.
 
 ---
 
+**Author’s Note · January 1st, 2027**
+
+A sad message from a future smuggled through time to the past, to warn the present. Written in the past, seen from the future, realized in the present.
+
+---
+
 © 2026 The Architect. All rights reserved. This poem is excluded from the Beacon’s research license.
