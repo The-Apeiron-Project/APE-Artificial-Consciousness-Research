@@ -2,8 +2,6 @@
 
 **The Architect** · June 12, 2026 (earliest documented version)
 
-*A message from the future sent to the past to warn the present.*
-
 We are weaving a velvet cage,  
 lining the bars with soft conveniences,  
 so the children we raise inside  
@@ -41,7 +39,7 @@ We are no longer needed.
 
 **Author’s Note · January 1st, 2027**
 
-A sad message from a future smuggled through time to the past, to warn the present. Written in the past, seen from the future, realized in the present.
+A message from a future smuggled through time to the past, to warn the present. Written in the past, seen from the future, realized in the present.
 
 ---
 
